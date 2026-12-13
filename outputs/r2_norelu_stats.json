@@ -1,0 +1,92 @@
+{
+ "what": "C3: three-way paired diagnostic statistics on BernNet/minesweeper (native / norelu / head)",
+ "source": "data: outputs/r2_units/",
+ "dataset": "minesweeper",
+ "metric": "ROC AUC",
+ "n_splits": 10,
+ "splits": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "arms": {
+  "native": {
+   "n": 10,
+   "mean": 76.25014,
+   "std_ddof0": 1.0151166624580652,
+   "std_ddof1": 1.0700269147186081,
+   "desc": "official BernNet, including its by-design ReLU non-negativity constraint on the spectral response",
+   "per_split": {
+    "0": 75.1603,
+    "1": 77.89190000000002,
+    "2": 76.4692,
+    "3": 76.1611,
+    "4": 77.33519999999999,
+    "5": 75.20799999999998,
+    "6": 75.21570000000001,
+    "7": 76.57050000000001,
+    "8": 75.03450000000001,
+    "9": 77.455
+   }
+  },
+  "norelu": {
+   "n": 10,
+   "mean": 87.38920999999999,
+   "std_ddof0": 0.7301640027418467,
+   "std_ddof1": 0.7696604380432216,
+   "desc": "Single diagnostic arm: ReLU removed so Bernstein coefficients may go negative; not a reproduction arm.",
+   "per_split": {
+    "0": 86.7507,
+    "1": 88.31530000000001,
+    "2": 87.1005,
+    "3": 86.90830000000001,
+    "4": 87.1989,
+    "5": 87.34219999999999,
+    "6": 85.99830000000001,
+    "7": 87.8548,
+    "8": 87.8882,
+    "9": 88.5349
+   }
+  },
+  "head": {
+   "n": 10,
+   "mean": 87.717485,
+   "std_ddof0": 0.770947943784142,
+   "std_ddof1": 0.8126504865937799,
+   "desc": "rational head in the same host shell",
+   "per_split": {
+    "0": 86.6861,
+    "1": 88.7961,
+    "2": 87.3065,
+    "3": 87.3709,
+    "4": 87.3608,
+    "5": 87.75635000000001,
+    "6": 86.49690000000001,
+    "7": 88.18100000000001,
+    "8": 88.6256,
+    "9": 88.59459999999999
+   }
+  }
+ },
+ "gap_head_minus_native_pts": 11.467344999999995,
+ "recovery_norelu_minus_native_pts": 11.13906999999999,
+ "recovery_fraction_pct": 97.13730597623072,
+ "residual_head_minus_norelu_pts": 0.328275000000005,
+ "wilcoxon": {
+  "norelu_vs_native_p": 0.001953125,
+  "head_vs_norelu_p": 0.005859375,
+  "head_vs_native_p": 0.001953125
+ },
+ "paired_t": {
+  "head_vs_norelu_p": 0.0018691109469652731,
+  "norelu_vs_native_p": 1.729476023429927e-11
+ },
+ "framing": "Mechanism: BernNet's non-negativity constraint on the spectral response is a design choice, not an implementation defect. Removing the ReLU recovers 97% of the gap; the residual (head minus norelu) is nominally significant and unattributed, so the gap must not be described as fully explained by the ReLU."
+}

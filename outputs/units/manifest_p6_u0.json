@@ -1,0 +1,20 @@
+{
+ "line": 0,
+ "manifest": "manifest_p6",
+ "cfg": {
+  "kind": "eigprep",
+  "dataset": "roman-empire"
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "cached": false,
+  "n": 22662,
+  "eigh_seconds": 1129.9186313152313,
+  "gb": 4.108529952
+ },
+ "status": "ok",
+ "seconds": 1163.6
+}

@@ -1,0 +1,488 @@
+{
+ "band": 1.0,
+ "repro": {
+  "minesweeper|gpr": {
+   "published": 86.24,
+   "official_mean": 87.25393,
+   "official_std": 0.781670680082091,
+   "paper_response_level": 89.83,
+   "n": 10
+  },
+  "tolokers|gpr": {
+   "published": 72.94,
+   "official_mean": 69.18949567414711,
+   "official_std": 0.9553633438303104,
+   "paper_response_level": 78.07,
+   "n": 10
+  },
+  "roman-empire|gpr": {
+   "published": 64.85,
+   "official_mean": 64.91352021694183,
+   "official_std": 0.6236909679229186,
+   "paper_response_level": 72.05,
+   "n": 10
+  },
+  "amazon-ratings|gpr": {
+   "published": 44.88,
+   "official_mean": 45.11023968458176,
+   "official_std": 0.3362502272046815,
+   "paper_response_level": 46.91,
+   "n": 10
+  },
+  "questions|gpr": {
+   "published": 55.48,
+   "official_mean": 55.30275173224292,
+   "official_std": 3.664482286044223,
+   "paper_response_level": 73.7,
+   "n": 10
+  },
+  "minesweeper|bernnet": {
+   "published": null,
+   "official_mean": 76.25014,
+   "official_std": 1.0151166624580652,
+   "paper_response_level": 89.98,
+   "n": 10
+  },
+  "tolokers|bernnet": {
+   "published": null,
+   "official_mean": 69.56755366307964,
+   "official_std": 0.7616113946671776,
+   "paper_response_level": 77.78,
+   "n": 10
+  },
+  "roman-empire|bernnet": {
+   "published": null,
+   "official_mean": 64.68231439590454,
+   "official_std": 0.41061832627148037,
+   "paper_response_level": 72.78,
+   "n": 10
+  },
+  "amazon-ratings|bernnet": {
+   "published": null,
+   "official_mean": 44.58435356616974,
+   "official_std": 0.41705108653285244,
+   "paper_response_level": 48.69,
+   "n": 10
+  },
+  "questions|bernnet": {
+   "published": null,
+   "official_mean": 56.17733642108569,
+   "official_std": 1.4666071021060902,
+   "paper_response_level": null,
+   "n": 10
+  }
+ },
+ "parity": {
+  "minesweeper|gpr|default": {
+   "n": 10,
+   "config": "default",
+   "native_mean": 87.25393,
+   "head_mean": 87.71439000000001,
+   "diff_mean": 0.4604600000000033,
+   "diff_std": 0.2154889437741285,
+   "wilcoxon_p": 0.001953125,
+   "tost_p": 1.2019528734582423e-05,
+   "tost_p_lower": 2.46478850106441e-09,
+   "tost_p_upper": 1.2019528734582423e-05,
+   "ci90": [
+    0.33554510885942157,
+    0.585374891140585
+   ],
+   "equivalent": true,
+   "no_difference": false,
+   "verdict": "equiv"
+  },
+  "tolokers|gpr|default": {
+   "n": 10,
+   "config": "default",
+   "native_mean": 69.18949567414711,
+   "head_mean": 69.13432105393015,
+   "diff_mean": -0.05517462021695394,
+   "diff_std": 0.5787204571414228,
+   "wilcoxon_p": 0.845703125,
+   "tost_p": 0.0002964424441543136,
+   "tost_p_lower": 0.0002964424441543136,
+   "tost_p_upper": 0.00013543735275642956,
+   "ci90": [
+    -0.39064799364636943,
+    0.2802987532124615
+   ],
+   "equivalent": true,
+   "no_difference": true,
+   "verdict": "PARITY"
+  },
+  "roman-empire|gpr|default": {
+   "n": 10,
+   "config": "default",
+   "native_mean": 64.91352021694183,
+   "head_mean": 65.21355509757996,
+   "diff_mean": 0.30003488063812256,
+   "diff_std": 0.6776992353231791,
+   "wilcoxon_p": 0.048828125,
+   "tost_p": 0.00487104798039852,
+   "tost_p_lower": 9.337908038180253e-05,
+   "tost_p_upper": 0.00487104798039852,
+   "ci90": [
+    -0.09281463044948068,
+    0.6928843917257258
+   ],
+   "equivalent": true,
+   "no_difference": false,
+   "verdict": "equiv"
+  },
+  "amazon-ratings|gpr|default": {
+   "n": 10,
+   "config": "default",
+   "native_mean": 45.11023968458176,
+   "head_mean": 44.773803651332855,
+   "diff_mean": -0.33643603324890137,
+   "diff_std": 0.4816098400369861,
+   "wilcoxon_p": 0.064453125,
+   "tost_p": 0.0009157307308045519,
+   "tost_p_lower": 0.0009157307308045519,
+   "tost_p_upper": 5.2483480551648035e-06,
+   "ci90": [
+    -0.615616206889327,
+    -0.05725585960847579
+   ],
+   "equivalent": true,
+   "no_difference": true,
+   "verdict": "PARITY"
+  },
+  "questions|gpr|default": {
+   "n": 10,
+   "config": "default",
+   "native_mean": 55.30275173224292,
+   "head_mean": 58.44804772008894,
+   "diff_mean": 3.145295987846017,
+   "diff_std": 4.508897896740779,
+   "wilcoxon_p": 0.083984375,
+   "tost_p": 0.9166559213420641,
+   "tost_p_lower": 0.008694194280395423,
+   "tost_p_upper": 0.9166559213420641,
+   "ci90": [
+    0.5315726103453229,
+    5.759019365346711
+   ],
+   "equivalent": false,
+   "no_difference": true,
+   "verdict": "inconcl"
+  },
+  "minesweeper|bernnet|default": {
+   "n": 10,
+   "config": "default",
+   "native_mean": 76.25014,
+   "head_mean": 87.717485,
+   "diff_mean": 11.467344999999998,
+   "diff_std": 0.9834141922828545,
+   "wilcoxon_p": 0.001953125,
+   "tost_p": 0.999999999955549,
+   "tost_p_lower": 9.30211757362912e-12,
+   "tost_p_upper": 0.999999999955549,
+   "ci90": [
+    10.897278273496026,
+    12.03741172650397
+   ],
+   "equivalent": false,
+   "no_difference": false,
+   "verdict": "differ"
+  },
+  "tolokers|bernnet|default": {
+   "n": 10,
+   "config": "default",
+   "native_mean": 69.56755366307964,
+   "head_mean": 70.61642726032929,
+   "diff_mean": 1.0488735972496728,
+   "diff_std": 1.5589585521101066,
+   "wilcoxon_p": 0.083984375,
+   "tost_p": 0.5383990894581133,
+   "tost_p_lower": 0.0012310671506676881,
+   "tost_p_upper": 0.5383990894581133,
+   "ci90": [
+    0.145174621242659,
+    1.9525725732566865
+   ],
+   "equivalent": false,
+   "no_difference": true,
+   "verdict": "inconcl"
+  },
+  "roman-empire|bernnet|default": {
+   "n": 10,
+   "config": "default",
+   "native_mean": 64.68231439590454,
+   "head_mean": 65.63360333442688,
+   "diff_mean": 0.9512889385223389,
+   "diff_std": 0.9828890855147331,
+   "wilcoxon_p": 0.00390625,
+   "tost_p": 0.43946260069211945,
+   "tost_p_lower": 7.236586429697808e-05,
+   "tost_p_upper": 0.43946260069211945,
+   "ci90": [
+    0.3815266065438041,
+    1.5210512705008736
+   ],
+   "equivalent": false,
+   "no_difference": false,
+   "verdict": "differ"
+  },
+  "amazon-ratings|bernnet|default": {
+   "n": 10,
+   "config": "default",
+   "native_mean": 44.58435356616974,
+   "head_mean": 44.71827566623688,
+   "diff_mean": 0.13392210006713867,
+   "diff_std": 0.4632030021984236,
+   "wilcoxon_p": 0.310546875,
+   "tost_p": 0.00011274839762190482,
+   "tost_p_lower": 1.4377905561062451e-05,
+   "tost_p_upper": 0.00011274839762190482,
+   "ci90": [
+    -0.13458797558785873,
+    0.4024321757221361
+   ],
+   "equivalent": true,
+   "no_difference": true,
+   "verdict": "PARITY"
+  },
+  "questions|bernnet|default": {
+   "n": 10,
+   "config": "default",
+   "native_mean": 56.17733642108569,
+   "head_mean": 57.0655366201118,
+   "diff_mean": 0.8882001990261109,
+   "diff_std": 2.9219015654631257,
+   "wilcoxon_p": 0.322265625,
+   "tost_p": 0.4531757695424246,
+   "tost_p_lower": 0.03567792645167043,
+   "tost_p_upper": 0.4531757695424246,
+   "ci90": [
+    -0.805571228782716,
+    2.581971626834938
+   ],
+   "equivalent": false,
+   "no_difference": true,
+   "verdict": "inconcl"
+  },
+  "tolokers|gpr|a0.9_lr0.05_dp0.7_PPR": {
+   "n": 10,
+   "config": "a0.9_lr0.05_dp0.7_PPR",
+   "native_mean": 72.08962351116642,
+   "head_mean": 69.5699531490203,
+   "diff_mean": -2.5196703621461425,
+   "diff_std": 2.1880472583028583,
+   "wilcoxon_p": 0.013671875,
+   "tost_p": 0.9721625021358239,
+   "tost_p_lower": 0.9721625021358239,
+   "tost_p_upper": 0.00032837912193622507,
+   "ci90": [
+    -3.7880402390148067,
+    -1.2513004852774783
+   ],
+   "equivalent": false,
+   "no_difference": false,
+   "verdict": "differ"
+  },
+  "tolokers|bernnet|hrec": {
+   "n": 10,
+   "config": "hrec",
+   "native_mean": 69.60328499114766,
+   "head_mean": 69.79367471104494,
+   "diff_mean": 0.1903897198973013,
+   "diff_std": 0.8640733353070472,
+   "wilcoxon_p": 0.625,
+   "tost_p": 0.007941518943828288,
+   "tost_p_lower": 0.0009163857313523046,
+   "tost_p_upper": 0.007941518943828288,
+   "ci90": [
+    -0.3104973545249266,
+    0.6912767943195293
+   ],
+   "equivalent": true,
+   "no_difference": true,
+   "verdict": "PARITY"
+  },
+  "questions|bernnet|hrec": {
+   "n": 10,
+   "config": "hrec",
+   "native_mean": 63.42748707600165,
+   "head_mean": 58.3350357531245,
+   "diff_mean": -5.092451322877155,
+   "diff_std": 2.1640145346924893,
+   "wilcoxon_p": 0.001953125,
+   "tost_p": 0.9998962723998472,
+   "tost_p_lower": 0.9998962723998472,
+   "tost_p_upper": 4.664728815685342e-06,
+   "ci90": [
+    -6.346889881502654,
+    -3.8380127642516557
+   ],
+   "equivalent": false,
+   "no_difference": false,
+   "verdict": "differ"
+  },
+  "tolokers|gpr|bvb:a0.9_lr0.05_dp0.7_PPR|sh_lr0.05_dp0.5": {
+   "n": 10,
+   "config": "bvb:a0.9_lr0.05_dp0.7_PPR|sh_lr0.05_dp0.5",
+   "native_mean": 72.08962351116642,
+   "head_mean": 69.87363385200187,
+   "diff_mean": -2.2159896591645434,
+   "diff_std": 1.5372168750697146,
+   "wilcoxon_p": 0.001953125,
+   "tost_p": 0.9831097843068469,
+   "tost_p_lower": 0.9831097843068469,
+   "tost_p_upper": 4.874650028008765e-05,
+   "ci90": [
+    -3.1070853935706286,
+    -1.3248939247584581
+   ],
+   "equivalent": false,
+   "no_difference": false,
+   "verdict": "differ"
+  },
+  "minesweeper|bernnet|bvb:default|default": {
+   "n": 10,
+   "config": "bvb:default|default",
+   "native_mean": 76.25014,
+   "head_mean": 87.717485,
+   "diff_mean": 11.467344999999998,
+   "diff_std": 0.9834141922828545,
+   "wilcoxon_p": 0.001953125,
+   "tost_p": 0.999999999955549,
+   "tost_p_lower": 9.30211757362912e-12,
+   "tost_p_upper": 0.999999999955549,
+   "ci90": [
+    10.897278273496026,
+    12.03741172650397
+   ],
+   "equivalent": false,
+   "no_difference": false,
+   "verdict": "differ"
+  },
+  "tolokers|bernnet|bvb:hrec|default": {
+   "n": 10,
+   "config": "bvb:hrec|default",
+   "native_mean": 69.60328499114766,
+   "head_mean": 70.61642726032929,
+   "diff_mean": 1.0131422691816538,
+   "diff_std": 1.537176292754311,
+   "wilcoxon_p": 0.064453125,
+   "tost_p": 0.5104895943944143,
+   "tost_p_lower": 0.001258128937754923,
+   "tost_p_upper": 0.5104895943944143,
+   "ci90": [
+    0.12207005958116712,
+    1.9042144787821407
+   ],
+   "equivalent": false,
+   "no_difference": true,
+   "verdict": "inconcl"
+  },
+  "roman-empire|bernnet|bvb:default|default": {
+   "n": 10,
+   "config": "bvb:default|default",
+   "native_mean": 64.68231439590454,
+   "head_mean": 65.63360333442688,
+   "diff_mean": 0.9512889385223389,
+   "diff_std": 0.9828890855147331,
+   "wilcoxon_p": 0.00390625,
+   "tost_p": 0.43946260069211945,
+   "tost_p_lower": 7.236586429697808e-05,
+   "tost_p_upper": 0.43946260069211945,
+   "ci90": [
+    0.3815266065438041,
+    1.5210512705008736
+   ],
+   "equivalent": false,
+   "no_difference": false,
+   "verdict": "differ"
+  },
+  "amazon-ratings|bernnet|bvb:hrec|default": {
+   "n": 10,
+   "config": "bvb:hrec|default",
+   "native_mean": 45.41727900505066,
+   "head_mean": 44.71827566623688,
+   "diff_mean": -0.6990033388137817,
+   "diff_std": 0.6837225906461093,
+   "wilcoxon_p": 0.009765625,
+   "tost_p": 0.09865939202064836,
+   "tost_p_lower": 0.09865939202064836,
+   "tost_p_upper": 1.2765684554547568e-05,
+   "ci90": [
+    -1.0953444757884816,
+    -0.3026622018390818
+   ],
+   "equivalent": false,
+   "no_difference": false,
+   "verdict": "differ"
+  },
+  "questions|bernnet|bvb:hrec|hrec": {
+   "n": 10,
+   "config": "bvb:hrec|hrec",
+   "native_mean": 63.42748707600165,
+   "head_mean": 58.3350357531245,
+   "diff_mean": -5.092451322877155,
+   "diff_std": 2.1640145346924893,
+   "wilcoxon_p": 0.001953125,
+   "tost_p": 0.9998962723998472,
+   "tost_p_lower": 0.9998962723998472,
+   "tost_p_upper": 4.664728815685342e-06,
+   "ci90": [
+    -6.346889881502654,
+    -3.8380127642516557
+   ],
+   "equivalent": false,
+   "no_difference": false,
+   "verdict": "differ"
+  }
+ },
+ "tuned": {
+  "amazon-ratings|bernnet": {
+   "best_tag": "hrec",
+   "mean_val": 45.694921016693115,
+   "test_mean": 45.41727900505066,
+   "test_std": 0.4622501280808423,
+   "published": null,
+   "n_configs": 2
+  },
+  "minesweeper|bernnet": {
+   "best_tag": "default",
+   "mean_val": 75.727955,
+   "test_mean": 76.25014,
+   "test_std": 1.0151166624580652,
+   "published": null,
+   "n_configs": 2
+  },
+  "questions|bernnet": {
+   "best_tag": "hrec",
+   "mean_val": 63.6650249092242,
+   "test_mean": 63.42748707600165,
+   "test_std": 1.083262915353028,
+   "published": null,
+   "n_configs": 2
+  },
+  "roman-empire|bernnet": {
+   "best_tag": "default",
+   "mean_val": 65.08914351463318,
+   "test_mean": 64.68231439590454,
+   "test_std": 0.41061832627148037,
+   "published": null,
+   "n_configs": 2
+  },
+  "tolokers|bernnet": {
+   "best_tag": "hrec",
+   "mean_val": 70.40992710204492,
+   "test_mean": 69.60328499114766,
+   "test_std": 0.8263436473959541,
+   "published": null,
+   "n_configs": 2
+  },
+  "tolokers|gpr": {
+   "best_tag": "a0.9_lr0.05_dp0.7_PPR",
+   "mean_val": 72.54783037274494,
+   "test_mean": 72.08962351116642,
+   "test_std": 1.924087759305721,
+   "published": 72.94,
+   "n_configs": 33
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "dataset": "tolokers",
+ "n": 11758,
+ "nnz": 1049758,
+ "gmres_per_col_s": 0.07453649200033396,
+ "gmres_iters": 17.0,
+ "poly12_s": 0.04169215766402582,
+ "e2e_rational_gmres_s": 1.0745158480014652,
+ "e2e_gpr_s": 0.7752105741994455,
+ "lu_from_prior_run": {
+  "factor_s": 339.6,
+  "fill": 64.9,
+  "LU_MB": 1090,
+  "solve_s": 0.21
+ }
+}

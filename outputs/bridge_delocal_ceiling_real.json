@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "script": "scripts/n2_checks/bridge_delocal_ceiling_real.py",
+  "purpose": "delocalization audit 3/4: real-graph ceiling is soft (mean-field prediction, not a hard bound)",
+  "reconstructs": "internal note §8.2 audit_ceiling_breach.py (lost scratchpad)",
+  "source_docs": [
+   "internal note §3(c)/§3(d3)/§6(v)"
+  ],
+  "graph": "minesweeper",
+  "n": 10000,
+  "lam0": 0.75,
+  "delta": 0.06,
+  "K": 12,
+  "reps": 120,
+  "seeds": [
+   11,
+   22,
+   33
+  ],
+  "numpy_version": "1.26.4",
+  "runtime_sec": 143.6
+ },
+ "Ebar": 0.39633925668186587,
+ "mean_field_ceiling_AUC_max": 0.9497903985680338,
+ "per_seed": [
+  {
+   "seed": 11,
+   "mean": 0.9496434459999998,
+   "se": 0.0002482688833273089,
+   "sd": 0.0027196493544997067,
+   "max": 0.95486828,
+   "min": 0.9433398,
+   "frac_exceed_ceiling": 0.5166666666666667,
+   "mean_overshoot": -0.0001469525680339867,
+   "max_overshoot": 0.005077881431966191
+  },
+  {
+   "seed": 22,
+   "mean": 0.949570566,
+   "se": 0.0002223806130766955,
+   "sd": 0.002436057562678689,
+   "max": 0.9555682,
+   "min": 0.94331956,
+   "frac_exceed_ceiling": 0.49166666666666664,
+   "mean_overshoot": -0.00021983256803381757,
+   "max_overshoot": 0.005777801431966156
+  },
+  {
+   "seed": 33,
+   "mean": 0.9491022646666667,
+   "se": 0.0002599678578423722,
+   "sd": 0.0028478051993312712,
+   "max": 0.95605016,
+   "min": 0.94184488,
+   "frac_exceed_ceiling": 0.4083333333333333,
+   "mean_overshoot": -0.0006881339013671273,
+   "max_overshoot": 0.00625976143196616
+  }
+ ],
+ "pooled": {
+  "mean": 0.9494387588888888,
+  "sd": 0.0026841113863521845,
+  "frac_exceed_ceiling": 0.4722222222222222,
+  "max_overshoot": 0.00625976143196616,
+  "q95_overshoot": 0.00404164143196617
+ },
+ "VERDICT_ceiling_is_soft_not_hard_bound": true,
+ "implication": "R3 ratio gate needs a minimum-gap threshold F(Ē²)≥0.02 (Ē≳0.25); near the ceiling the ±0.004–0.006 transfer/realization error dominates."
+}

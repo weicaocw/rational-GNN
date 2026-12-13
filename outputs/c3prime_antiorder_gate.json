@@ -1,0 +1,120 @@
+{
+ "meta": {
+  "script": "scripts/n2_checks/c3prime_antiorder_gate.py",
+  "purpose": "C3' anti-order (sup vs AUC intra-class) construction gate",
+  "reconstructs": "internal note route-C counterexample C3' (lost scratchpad minimax_vs_ls.py)",
+  "closes": "internal note §7 gap #2 (C3' reproduced in appendix); internal note §7.3 item 33 / F8",
+  "construction": "A=minimax(LP over spectrum), B=LS-projection(L2(mu_bar)); AUC=1/2+(2/pi)arcsin(rho/sqrt2)",
+  "lam0": 0.75,
+  "delta": 0.06,
+  "K": 12,
+  "margin": 1e-06,
+  "has_minesweeper_cache": true,
+  "npz": "data/eigh_cache/minesweeper.npz",
+  "numpy_version": "1.26.4"
+ },
+ "results": {
+  "minesweeper": {
+   "label": "minesweeper (true spectrum)",
+   "n": 10000,
+   "lam_min": 1.1574854493638849e-15,
+   "lam_max": 1.5262683555847458,
+   "lp_status": 0,
+   "member_A_minimax": {
+    "sup_spec": 0.1856844348693854,
+    "sup_grid": 0.18598850091832753,
+    "rho": 0.8313832070133215,
+    "Ebar": 0.5556995259096814,
+    "auc": 0.900071966352455
+   },
+   "member_B_LS": {
+    "sup_spec": 0.31822205455737085,
+    "sup_grid": 0.3182492563613565,
+    "rho": 0.9181041300489099,
+    "Ebar": 0.3963392566818664,
+    "auc": 0.9497903985680336
+   },
+   "antiorder": {
+    "sup_A_lt_sup_B": true,
+    "auc_A_lt_auc_B": true,
+    "sup_gap": 0.13253761968798544,
+    "auc_gap": 0.04971843221557859,
+    "CONFIRMED": true
+   },
+   "mc_corroboration": {
+    "A_mc_auc": 0.8992548352159344,
+    "A_mc_sd": 0.0018809121098295437,
+    "A_formula": 0.900071966352455,
+    "B_mc_auc": 0.9494280347531276,
+    "B_mc_sd": 0.0009743142655333238,
+    "B_formula": 0.9497903985680336,
+    "mc_antiorder_A_lt_B": true,
+    "max_abs_formula_minus_mc": 0.0008171311365205991
+   }
+  },
+  "synthetic_uniform": {
+   "label": "synthetic (uniform grid)",
+   "n": 4096,
+   "lam_min": 0.0,
+   "lam_max": 1.53,
+   "lp_status": 0,
+   "member_A_minimax": {
+    "sup_spec": 0.18696911655561574,
+    "sup_grid": 0.18697120193037703,
+    "rho": 0.8869801805768783,
+    "Ebar": 0.46180749156310613,
+    "auc": 0.9315898525953806
+   },
+   "member_B_LS": {
+    "sup_spec": 0.291110894296397,
+    "sup_grid": 0.29111324655098636,
+    "rho": 0.9303256313834535,
+    "Ebar": 0.36673453558531766,
+    "auc": 0.9570590328647635
+   },
+   "antiorder": {
+    "sup_A_lt_sup_B": true,
+    "auc_A_lt_auc_B": true,
+    "sup_gap": 0.10414177774078129,
+    "auc_gap": 0.02546918026938283,
+    "CONFIRMED": true
+   },
+   "mc_corroboration": {
+    "A_mc_auc": 0.9310477112990677,
+    "A_mc_sd": 0.0013349645893719888,
+    "A_formula": 0.9315898525953806,
+    "B_mc_auc": 0.9567741637954927,
+    "B_mc_sd": 0.0008223729637871467,
+    "B_formula": 0.9570590328647635,
+    "mc_antiorder_A_lt_B": true,
+    "max_abs_formula_minus_mc": 0.0005421412963129146
+   }
+  }
+ },
+ "anchor_self_check": {
+  "minimax_sup_err": {
+   "computed": 0.1856844348693854,
+   "anchor": 0.186,
+   "tol": 0.004,
+   "hit": true
+  },
+  "ls_Ebar": {
+   "computed": 0.3963392566818664,
+   "anchor": 0.3963,
+   "tol": 0.003,
+   "hit": true
+  },
+  "ls_auc": {
+   "computed": 0.9497903985680336,
+   "anchor": 0.9498,
+   "tol": 0.003,
+   "hit": true
+  }
+ },
+ "gate": {
+  "ANTI_ORDER_CONFIRMED": true,
+  "also_on_synthetic": true,
+  "anchors_reproduced": true,
+  "primary_spectrum": "minesweeper"
+ }
+}

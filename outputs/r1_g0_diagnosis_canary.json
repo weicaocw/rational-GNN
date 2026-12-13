@@ -1,0 +1,461 @@
+{
+ "meta": {
+  "task": "R1-G0 sharpness diagnostic run first, with a preregistered two-sided prediction table",
+  "spec": "A2 diagnostic gate, the R1 preregistered rows, and the LP class limits",
+  "preregistered_criterion": "SHARP <=> delta_est <= 0.1*lambda_max and transition_density_ratio >= 0.5 (gates frozen in advance; calibrated once on minesweeper plus a synthetic cell, see the header of scripts/diag_sharpness.py)",
+  "prediction_rule": "SHARP -> rational_should_win; SMOOTH -> parity (the preregistered two-sided prediction)",
+  "lp12_note": "The degree-12 LP class limit is an adjoint diagnostic (a Chebyshev-basis minimax LP solved against the fitted optimal response on the true spectrum). Its numerical threshold was never preregistered, so it takes no part in the SHARP/SMOOTH verdict and is reported only for rank correlation.",
+  "anti_cherry_picking": "The diagnostic never reads any outcome file; post_hoc_prior_outcome is recorded only as an after-the-fact cross-check.",
+  "git_commit": "3c85c0e",
+  "instrument_md5": "698b7805baa745b3cfca6ef0f0ef3383",
+  "date": "2026-07-10 21:18:49",
+  "canary_subset": [
+   "roman-empire"
+  ]
+ },
+ "datasets": {
+  "roman-empire": {
+   "dataset": "roman-empire",
+   "group": "real11",
+   "n": 22662,
+   "status": "done",
+   "seconds": 38.6,
+   "delta_est": 0.07342827650987427,
+   "delta_over_lammax": 0.03718848896646725,
+   "no_dominant_transition": false,
+   "lambda_star": 0.8761796622239053,
+   "lam_max": 1.9744893796595049,
+   "transition_density_ratio": 0.8531435713368083,
+   "gain_range": 1.019221281350252,
+   "lp12_class_limit_raw": 0.16802519107347957,
+   "lp12_class_limit_rel": 0.16485643907560668,
+   "verdict": "SHARP",
+   "prediction": "rational_should_win",
+   "curve": {
+    "lambda": [
+     0.012340558622871905,
+     0.03702167586861571,
+     0.06170279311435952,
+     0.08638391036010333,
+     0.11106502760584715,
+     0.13574614485159095,
+     0.16042726209733477,
+     0.18510837934307856,
+     0.2097894965888224,
+     0.2344706138345662,
+     0.25915173108031,
+     0.2838328483260538,
+     0.3085139655717976,
+     0.3331950828175414,
+     0.35787620006328524,
+     0.3825573173090291,
+     0.4072384345547728,
+     0.43191955180051667,
+     0.4566006690462605,
+     0.4812817862920043,
+     0.5059629035377481,
+     0.5306440207834919,
+     0.5553251380292357,
+     0.5800062552749795,
+     0.6046873725207234,
+     0.6293684897664671,
+     0.654049607012211,
+     0.6787307242579548,
+     0.7034118415036985,
+     0.7280929587494425,
+     0.7527740759951862,
+     0.7774551932409299,
+     0.8021363104866739,
+     0.8268174277324176,
+     0.8514985449781614,
+     0.8761796622239053,
+     0.900860779469649,
+     0.9255418967153928,
+     0.9502230139611367,
+     0.9749041312068805,
+     0.9995852484526243,
+     1.024266365698368,
+     1.0489474829441119,
+     1.0736286001898558,
+     1.0983097174355994,
+     1.1229908346813433,
+     1.1476719519270873,
+     1.1723530691728308,
+     1.1970341864185747,
+     1.2217153036643187,
+     1.2463964209100624,
+     1.2710775381558062,
+     1.29575865540155,
+     1.3204397726472938,
+     1.3451208898930376,
+     1.3698020071387815,
+     1.3944831243845253,
+     1.419164241630269,
+     1.443845358876013,
+     1.4685264761217567,
+     1.4932075933675004,
+     1.5178887106132444,
+     1.542569827858988,
+     1.5672509451047318,
+     1.5919320623504758,
+     1.6166131795962195,
+     1.6412942968419633,
+     1.6659754140877072,
+     1.690656531333451,
+     1.7153376485791947,
+     1.7400187658249386,
+     1.7646998830706824,
+     1.789381000316426,
+     1.81406211756217,
+     1.8387432348079138,
+     1.8634243520536575,
+     1.8881054692994015,
+     1.9127865865451452,
+     1.937467703790889,
+     1.962148821036633
+    ],
+    "g": [
+     0.541394457806644,
+     0.5545682338754928,
+     0.5736335407540377,
+     0.6019525581149124,
+     0.6435279966623715,
+     0.7005695278997719,
+     0.7711048948345045,
+     0.849900456129017,
+     0.9310284362961581,
+     1.0077385390935047,
+     1.0703104797204253,
+     1.1071049582392503,
+     1.1111610080500214,
+     1.0863257946325455,
+     1.0458736009060454,
+     1.0056093677700393,
+     0.9780383703889419,
+     0.9706247559064858,
+     0.9871201417119502,
+     1.0292825812815953,
+     1.0965004893440997,
+     1.1832836827192255,
+     1.2780845495545698,
+     1.3671311470207645,
+     1.441279044031499,
+     1.4982360090870477,
+     1.5366341210151127,
+     1.5488856897598808,
+     1.5223688382465752,
+     1.4503404635761488,
+     1.34425581580573,
+     1.2366162404814978,
+     1.1699676849568796,
+     1.1758698694331593,
+     1.2545017441332529,
+     1.3722933747177424,
+     1.4832463808671166,
+     1.5520941754070527,
+     1.560615739156896,
+     1.5057771022174076,
+     1.4044592243389413,
+     1.2987113518430737,
+     1.2349936256660339,
+     1.2253499550920368,
+     1.244019705640834,
+     1.2577904007505942,
+     1.246348192849835,
+     1.204726430504182,
+     1.139537529127011,
+     1.064121193883449,
+     0.9930632010180751,
+     0.9370877230758156,
+     0.900135836200776,
+     0.8798975462410425,
+     0.8717511286847612,
+     0.8738672648755367,
+     0.8895441933478414,
+     0.9242619144908573,
+     0.9792097412293681,
+     1.046786783531216,
+     1.1123347501700172,
+     1.160922620998029,
+     1.1850065487051238,
+     1.1883550512004688,
+     1.1822287881775522,
+     1.1764761659474887,
+     1.1738437506373485,
+     1.1704907765251462,
+     1.1597124226261002,
+     1.1362298084169593,
+     1.0995470880993048,
+     1.054660923956307,
+     1.0093824425211426,
+     0.9701701523997874,
+     0.9397350653508717,
+     0.917652317152932,
+     0.9022080381551669,
+     0.8913218758501121,
+     0.8823509453767021,
+     0.8719682933840647
+    ]
+   },
+   "class_onevsrest": 14
+  }
+ },
+ "pending_cluster": [],
+ "rank_correlation": {
+  "n_points": 1,
+  "gains_all11": {
+   "minesweeper": {
+    "rational": 0.9011,
+    "rational_n": 10,
+    "best_poly": 0.8998,
+    "best_poly_host": "BernNet",
+    "per_host": {
+     "GPR-GNN": {
+      "mean": 0.8983,
+      "n": 10
+     },
+     "BernNet": {
+      "mean": 0.8998,
+      "n": 10
+     },
+     "ChebNet": {
+      "mean": 0.8911,
+      "n": 10
+     }
+    },
+    "gain": 0.0013,
+    "metric": "AUC"
+   },
+   "tolokers": {
+    "rational": 0.7876,
+    "rational_n": 10,
+    "best_poly": 0.7877,
+    "best_poly_host": "ChebNet",
+    "per_host": {
+     "GPR-GNN": {
+      "mean": 0.7807,
+      "n": 10
+     },
+     "BernNet": {
+      "mean": 0.7778,
+      "n": 10
+     },
+     "ChebNet": {
+      "mean": 0.7877,
+      "n": 10
+     }
+    },
+    "gain": -0.0001,
+    "metric": "AUC"
+   },
+   "roman-empire": {
+    "rational": 0.7216,
+    "rational_n": 10,
+    "best_poly": 0.7278,
+    "best_poly_host": "BernNet",
+    "per_host": {
+     "GPR-GNN": {
+      "mean": 0.7205,
+      "n": 10
+     },
+     "BernNet": {
+      "mean": 0.7278,
+      "n": 10
+     },
+     "ChebNet": {
+      "mean": 0.7261,
+      "n": 10
+     }
+    },
+    "gain": -0.0062,
+    "metric": "ACC"
+   },
+   "amazon-ratings": {
+    "rational": 0.4854,
+    "rational_n": 10,
+    "best_poly": 0.4869,
+    "best_poly_host": "BernNet",
+    "per_host": {
+     "GPR-GNN": {
+      "mean": 0.4691,
+      "n": 10
+     },
+     "BernNet": {
+      "mean": 0.4869,
+      "n": 10
+     },
+     "ChebNet": {
+      "mean": 0.4851,
+      "n": 10
+     }
+    },
+    "gain": -0.0015,
+    "metric": "ACC"
+   },
+   "questions": {
+    "rational": 0.7108,
+    "rational_n": 10,
+    "best_poly": 0.7589,
+    "best_poly_host": "ChebNet",
+    "per_host": {
+     "GPR-GNN": {
+      "mean": 0.737,
+      "n": 10
+     },
+     "BernNet": {
+      "mean": 0.7383,
+      "n": 10
+     },
+     "ChebNet": {
+      "mean": 0.7589,
+      "n": 10
+     }
+    },
+    "gain": -0.0481,
+    "metric": "AUC"
+   },
+   "actor": {
+    "rational": 0.3251,
+    "rational_n": 10,
+    "best_poly": 0.3414,
+    "best_poly_host": "GPR-GNN",
+    "per_host": {
+     "GPR-GNN": {
+      "mean": 0.3414,
+      "n": 10
+     },
+     "BernNet": {
+      "mean": 0.3272,
+      "n": 10
+     },
+     "ChebNet": {
+      "mean": 0.3216,
+      "n": 10
+     }
+    },
+    "gain": -0.0163,
+    "metric": "ACC"
+   },
+   "chameleon-f": {
+    "rational": 0.3598,
+    "rational_n": 10,
+    "best_poly": 0.3763,
+    "best_poly_host": "ChebNet",
+    "per_host": {
+     "GPR-GNN": {
+      "mean": 0.3493,
+      "n": 10
+     },
+     "BernNet": {
+      "mean": 0.3589,
+      "n": 10
+     },
+     "ChebNet": {
+      "mean": 0.3763,
+      "n": 10
+     }
+    },
+    "gain": -0.0165,
+    "metric": "ACC"
+   },
+   "squirrel-f": {
+    "rational": 0.3534,
+    "rational_n": 10,
+    "best_poly": 0.3254,
+    "best_poly_host": "BernNet",
+    "per_host": {
+     "GPR-GNN": {
+      "mean": 0.3186,
+      "n": 10
+     },
+     "BernNet": {
+      "mean": 0.3254,
+      "n": 10
+     },
+     "ChebNet": {
+      "mean": 0.3239,
+      "n": 10
+     }
+    },
+    "gain": 0.028,
+    "metric": "ACC"
+   },
+   "cora": {
+    "rational": 0.8541,
+    "rational_n": 10,
+    "best_poly": 0.8487,
+    "best_poly_host": "BernNet",
+    "per_host": {
+     "GPR-GNN": {
+      "mean": 0.8343,
+      "n": 10
+     },
+     "BernNet": {
+      "mean": 0.8487,
+      "n": 10
+     },
+     "ChebNet": {
+      "mean": 0.7712,
+      "n": 10
+     }
+    },
+    "gain": 0.0054,
+    "metric": "ACC"
+   },
+   "citeseer": {
+    "rational": 0.692,
+    "rational_n": 10,
+    "best_poly": 0.6638,
+    "best_poly_host": "GPR-GNN",
+    "per_host": {
+     "GPR-GNN": {
+      "mean": 0.6638,
+      "n": 10
+     },
+     "BernNet": {
+      "mean": 0.6599,
+      "n": 10
+     },
+     "ChebNet": {
+      "mean": 0.6444,
+      "n": 10
+     }
+    },
+    "gain": 0.0282,
+    "metric": "ACC"
+   },
+   "pubmed": {
+    "rational": 0.8874,
+    "rational_n": 10,
+    "best_poly": 0.8955,
+    "best_poly_host": "BernNet",
+    "per_host": {
+     "GPR-GNN": {
+      "mean": 0.8907,
+      "n": 10
+     },
+     "BernNet": {
+      "mean": 0.8955,
+      "n": 10
+     },
+     "ChebNet": {
+      "mean": 0.8891,
+      "n": 10
+     }
+    },
+    "gain": -0.0081,
+    "metric": "ACC"
+   }
+  },
+  "scatter": [
+   {
+    "dataset": "roman-empire",
+    "lp12_rel": 0.16485643907560668,
+    "neg_delta_over_lammax": -0.03718848896646725,
+    "density_ratio": 0.8531435713368083,
+    "gain": -0.0062,
+    "metric": "ACC"
+   }
+  ]
+ }
+}

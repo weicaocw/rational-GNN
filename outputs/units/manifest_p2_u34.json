@@ -1,0 +1,21 @@
+{
+ "line": 34,
+ "manifest": "manifest_p2",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "questions",
+  "host": "BernNet",
+  "resp": "rational",
+  "split": 4
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.7525164565963764,
+  "sec_per_step": 0.6483816641113687
+ },
+ "status": "ok",
+ "seconds": 215.5
+}

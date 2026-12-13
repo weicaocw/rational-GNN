@@ -1,0 +1,630 @@
+{
+ "reference": "outputs/plugin_sharp_cell_r6.json (10-seed)",
+ "specformer_meta": [
+  {
+   "file": "specformer_sharp_cell_eighonly_hpc1.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": "node.cluster.site",
+   "seed_range": null,
+   "eigh_cost": {
+    "eigh_sec": 16.081970691680908,
+    "recon_sec": 3.013542890548706,
+    "n": 10000
+   }
+  },
+  {
+   "file": "specformer_sharp_cell_local_d0.06_s0.json",
+   "env": "local(torch2.2.2,thrdef)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 0,
+   "torch": "2.2.2",
+   "host": "anon.local",
+   "seed_range": [
+    0
+   ],
+   "eigh_cost": {
+    "eigh_sec": 273.4211242198944,
+    "recon_sec": 27.595733642578125,
+    "n": 10000
+   }
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.06_s0.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    0
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.06_s1.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    1
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.06_s2.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    2
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.06_s3.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    3
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.06_s4.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    4
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.06_s5.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    5
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.06_s6.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    6
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.06_s7.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    7
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.06_s8.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    8
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.06_s9.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    9
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.12_s0.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    0
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.12_s1.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    1
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.12_s2.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    2
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.12_s3.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    3
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.12_s4.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    4
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.12_s5.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    5
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.12_s6.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    6
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.12_s7.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    7
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.12_s8.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    8
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.12_s9.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    9
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.5_s0.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    0
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.5_s1.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    1
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.5_s2.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    2
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.5_s3.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    3
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.5_s4.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    4
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.5_s5.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    5
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.5_s6.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    6
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.5_s7.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    7
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.5_s8.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    8
+   ],
+   "eigh_cost": null
+  },
+  {
+   "file": "specformer_sharp_cell_hpc1_small_d0.5_s9.json",
+   "env": "hpc1(torch2.9.1,thr8)",
+   "config": "small",
+   "device": "cpu",
+   "threads": 8,
+   "torch": "2.9.1",
+   "host": null,
+   "seed_range": [
+    9
+   ],
+   "eigh_cost": null
+  }
+ ],
+ "rows": [
+  {
+   "delta": 0.5,
+   "gpr_native": [
+    0.9996190586020441,
+    0.00011234266826875372
+   ],
+   "bern_native": [
+    0.9998200338030842,
+    9.307502349255127e-05
+   ],
+   "rational": [
+    0.9997967785195894,
+    6.124235111609065e-05,
+    13
+   ],
+   "specformer": {
+    "small": {
+     "auc_mean": 0.9998480086402992,
+     "auc_std": 8.62050523413435e-05,
+     "n_seeds": 10,
+     "aucs_by_seed": {
+      "0": 0.9998084676310296,
+      "1": 0.9999652491312283,
+      "2": 0.9998972236892645,
+      "3": 0.9997602260226023,
+      "4": 0.9998339979664751,
+      "5": 0.9998112363618271,
+      "6": 0.9999292318833621,
+      "7": 0.9999387455743678,
+      "8": 0.9996687380745707,
+      "9": 0.9998669700682654
+     },
+     "params": 2233,
+     "sec_per_epoch_by_env": {
+      "hpc1(torch2.9.1,thr8)": 0.37346946718356744
+     },
+     "epochs_by_env": {
+      "hpc1(torch2.9.1,thr8)": 497.2
+     }
+    }
+   },
+   "gap_spec_small_minus_rational": 5.123012070984423e-05
+  },
+  {
+   "delta": 0.12,
+   "gpr_native": [
+    0.9386204595729405,
+    0.005032598541665586
+   ],
+   "bern_native": [
+    0.9746695609817101,
+    0.0022026782666391773
+   ],
+   "rational": [
+    0.9986074550779691,
+    0.00038006307840104893,
+    13
+   ],
+   "specformer": {
+    "small": {
+     "auc_mean": 0.999712574102765,
+     "auc_std": 7.956941797230641e-05,
+     "n_seeds": 10,
+     "aucs_by_seed": {
+      "0": 0.9996212476327977,
+      "1": 0.9997362151144489,
+      "2": 0.9996008403361345,
+      "3": 0.9997007331662406,
+      "4": 0.9997997439422542,
+      "5": 0.9997949967199475,
+      "6": 0.9996232466092195,
+      "7": 0.9997167318708398,
+      "8": 0.9996832492873109,
+      "9": 0.9998487363484555
+     },
+     "params": 2233,
+     "sec_per_epoch_by_env": {
+      "hpc1(torch2.9.1,thr8)": 0.2829319260417195
+     },
+     "epochs_by_env": {
+      "hpc1(torch2.9.1,thr8)": 690.0
+     }
+    }
+   },
+   "gap_spec_small_minus_rational": 0.0011051190247959308
+  },
+  {
+   "delta": 0.06,
+   "gpr_native": [
+    0.8316987424690698,
+    0.007472134815704428
+   ],
+   "bern_native": [
+    0.8797361768137536,
+    0.005901624898464062
+   ],
+   "rational": [
+    0.9985573808328093,
+    0.0002770753094327982,
+    13
+   ],
+   "specformer": {
+    "small": {
+     "auc_mean": 0.999737661641699,
+     "auc_std": 0.00012087993301781709,
+     "n_seeds": 10,
+     "aucs_by_seed": {
+      "0": 0.9998337493349974,
+      "1": 0.9998427443387962,
+      "2": 0.9996389601953616,
+      "3": 0.9998004987531172,
+      "4": 0.999448246551541,
+      "5": 0.9998534970333149,
+      "6": 0.9996699306029092,
+      "7": 0.9996884950159203,
+      "8": 0.9998084988031175,
+      "9": 0.9997919957879147
+     },
+     "params": 2233,
+     "sec_per_epoch_by_env": {
+      "local(torch2.2.2,thrdef)": 2.585033871644845,
+      "hpc1(torch2.9.1,thr8)": 0.2801643936585123
+     },
+     "epochs_by_env": {
+      "local(torch2.2.2,thrdef)": 489.0,
+      "hpc1(torch2.9.1,thr8)": 486.6
+     }
+    }
+   },
+   "gap_spec_small_minus_rational": 0.0011802808088896555
+  }
+ ],
+ "verdicts": [
+  {
+   "delta": 0.12,
+   "spec_auc": 0.999712574102765,
+   "rational_auc": 0.9986074550779691,
+   "gap_auc_pts": 0.11051190247959308,
+   "head_within_1pt": true,
+   "both_at_ceiling": true,
+   "verdict": "Upper bound as a ceiling: Specformer and the head both reach ~0.999; the head gets there with 13 spectral parameters."
+  },
+  {
+   "delta": 0.06,
+   "spec_auc": 0.999737661641699,
+   "rational_auc": 0.9985573808328093,
+   "gap_auc_pts": 0.11802808088896555,
+   "head_within_1pt": true,
+   "both_at_ceiling": true,
+   "verdict": "Upper bound as a ceiling: Specformer and the head both reach ~0.999; the head gets there with 13 spectral parameters."
+  }
+ ],
+ "cost": {
+  "specformer_small@local(torch2.2.2,thrdef)": {
+   "params": 2233,
+   "sec_per_epoch": 2.585033871644845,
+   "epochs_mean": 489.0,
+   "train_wall_sec_per_seed": 1264.0815632343292,
+   "one_time_eigh_sec": 273.4211242198944
+  },
+  "specformer_small@hpc1(torch2.9.1,thr8)": {
+   "params": 2233,
+   "sec_per_epoch": 0.3121885956279331,
+   "epochs_mean": 557.9333333333334,
+   "train_wall_sec_per_seed": 174.18042378734484,
+   "one_time_eigh_sec": 16.081970691680908
+  },
+  "rational_head@local": {
+   "params": 13,
+   "sec_per_step_mean": 0.44587914346988544,
+   "steps": 300,
+   "one_time_eigh_sec": 0.0,
+   "train_wall_sec_per_seed": 133.76374304096564,
+   "note": "Eig-free: training and inference need only sparse LU/GMRES, never an eigendecomposition. For this table the spectral propagation reuses cached eigenvectors on the same pipeline as the hosts."
+  },
+  "rational_head@hpc1": {
+   "params": 13,
+   "steps": 300,
+   "unit_wall_sec_mean_incl_load": 55.1,
+   "n_units": 40,
+   "source": "outputs/units_r6/manifest_r6_fig4_u*.json (resp=rational)"
+  }
+ },
+ "yelpchi_rur_optional": {
+  "specformer_penn": {
+   "auc_mean": 0.8580851919526129,
+   "auc_std": 0.0033010249470222085,
+   "ap_mean": 0.5383958893534455,
+   "n_seeds": 3,
+   "params": 34245,
+   "sec_per_epoch": 0.33330118317604623,
+   "epochs_mean": 924.3333333333334,
+   "one_time_eigh_sec_cluster": 2662.9,
+   "spectrum": "sm3000+lm3000 (official Penn94 truncated spectrum, sliced from the cached full spectrum)"
+  },
+  "duel_reference": {
+   "single13_rational": 0.799330782437485,
+   "single13_best_poly": 0.7989997326523127,
+   "bank5_25p_rational": 0.8892592905823434,
+   "bank5_beta_bwgnn": 0.8853522945015764
+  }
+ }
+}

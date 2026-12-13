@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "script": "scripts/n2_checks/bridge_delocal_ceiling_2group.py",
+  "purpose": "delocalization audit 4/4: synthetic two-group ceiling breach (weight mismatch)",
+  "reconstructs": "internal note §8.2 ceiling_breach_2group.py (lost scratchpad)",
+  "source_docs": [
+   "internal note §3(d3)"
+  ],
+  "faithful_reconstruction_note": "reproduces the mechanism (pooled AUC > avg-rho mean-field, pooled≈pernode); reconstructed breach up to +0.018, smaller than the lost original +0.037.",
+  "n": 40000,
+  "reps": 60,
+  "seed": 7,
+  "numpy_version": "1.26.4"
+ },
+ "rows": [
+  {
+   "rho_hi": 0.99,
+   "rho_lo": 0.1,
+   "auc_obs": 0.7693807564357973,
+   "obs_se": 0.000270905100748,
+   "pred_from_avg_rho": 0.7518545629136034,
+   "pred_pernode_avg": 0.7693593143780358,
+   "breach_vs_avg_rho": 0.017526193522193867,
+   "pooled_matches_pernode": true
+  },
+  {
+   "rho_hi": 0.999,
+   "rho_lo": 0.2,
+   "auc_obs": 0.7948404337668357,
+   "obs_se": 0.0002631304762152116,
+   "pred_from_avg_rho": 0.77868580057523,
+   "pred_pernode_avg": 0.7948490843577369,
+   "breach_vs_avg_rho": 0.016154633191605705,
+   "pooled_matches_pernode": true
+  },
+  {
+   "rho_hi": 0.99,
+   "rho_lo": 0.3,
+   "auc_obs": 0.8148078200410055,
+   "obs_se": 0.0002464216849589929,
+   "pred_from_avg_rho": 0.8014966032112671,
+   "pred_pernode_avg": 0.8148732977542178,
+   "breach_vs_avg_rho": 0.013311216829738348,
+   "pooled_matches_pernode": true
+  },
+  {
+   "rho_hi": 0.95,
+   "rho_lo": 0.2,
+   "auc_obs": 0.7795592197702418,
+   "obs_se": 0.0002603529354535704,
+   "pred_from_avg_rho": 0.7665619704730118,
+   "pred_pernode_avg": 0.7796249368688446,
+   "breach_vs_avg_rho": 0.012997249297230007,
+   "pooled_matches_pernode": true
+  }
+ ],
+ "max_breach_vs_avg_rho": 0.017526193522193867,
+ "all_breaches_positive": true,
+ "all_pooled_match_pernode": true,
+ "VERDICT_ceiling_breachable_by_weight_mismatch": true
+}

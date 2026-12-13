@@ -1,0 +1,49 @@
+{
+ "generated": "2026-07-11T04:28:54",
+ "purpose": "internal note D-W4: disclose CPU model / cores / memory / library versions backing all wall-clock and sec_per_step claims.",
+ "primary_experiment_host_hpc1": {
+  "role": "primary experiment host (the HPC cluster CPU cluster; all cluster sec_per_step / LP timings measured here)",
+  "cluster": "redacted.example.org (the site)",
+  "login_node": "node.cluster.site",
+  "compute_node_sampled": [
+   "compute-node-a (scontrol)",
+   "compute-node-b (/proc/cpuinfo via srun)"
+  ],
+  "cpu_model": "Intel(R) Xeon(R) 6972P (Granite Rapids)",
+  "sockets": 2,
+  "cores_per_socket": 96,
+  "threads_per_core": 1,
+  "total_cpus": 192,
+  "memory_gb": 748.0,
+  "arch": "x86_64",
+  "node_feature": "redacted",
+  "login_node_cpu": "withheld (login node; not experiment hardware)",
+  "partitions": [
+   "interactive",
+   "backfill",
+   "batch-bycore"
+  ],
+  "slurm_account": "redacted-alloc",
+  "venv": "/scratch/anon/aaa/venv (torch 2.9.1 / scipy 1.17.0 / numpy 2.4.2)",
+  "typical_job_request": "cpus-per-task=4, mem=8-24G (units subset of a 192-core node)",
+  "provenance": "scontrol + srun /proc/cpuinfo on two sampled compute nodes (job 0000000), 2026-07-11"
+ },
+ "dev_canary_host_local": {
+  "role": "dev / canary host (macOS)",
+  "cpu_model": "Intel(R) Core(TM) i7-9750H CPU @ 2.60GHz",
+  "logical_cpus": 12,
+  "physical_cpus": 6,
+  "memory_gb": 32.0,
+  "platform": "macOS-26.0.1-x86_64-i386-64bit",
+  "lib_versions": {
+   "torch": "2.2.2",
+   "scipy": "1.15.3",
+   "numpy": "1.26.4"
+  }
+ },
+ "gpu_microbench_host": {
+  "role": "GPU micro-benchmark host (efficiency verification, D-W4/Top-4)",
+  "note": "referenced from outputs/microbench_gpu.json",
+  "gpu_model": "NVIDIA L40S (a GPU cluster)"
+ }
+}

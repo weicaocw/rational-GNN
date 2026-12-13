@@ -1,0 +1,113 @@
+{
+ "gpu": "NVIDIA L40S",
+ "torch": "2.9.1",
+ "runs": [
+  {
+   "dataset": "roman-empire",
+   "device": "cuda",
+   "dtype": "torch.float32",
+   "n": 22662,
+   "nnz": 88516,
+   "cols": 18,
+   "poly12_chain_s": 0.0008883178234100342,
+   "gmres_1col_s": 2.2585316272452474,
+   "gmres_iters": 400,
+   "gmres_relres": 0.06444301456212997
+  },
+  {
+   "dataset": "roman-empire",
+   "device": "cuda",
+   "dtype": "torch.float64",
+   "n": 22662,
+   "nnz": 88516,
+   "cols": 18,
+   "poly12_chain_s": 0.000412618275731802,
+   "gmres_1col_s": 0.8741725538857281,
+   "gmres_iters": 400,
+   "gmres_relres": 0.06023844010894568
+  },
+  {
+   "dataset": "roman-empire",
+   "device": "cpu",
+   "dtype": "torch.float32",
+   "n": 22662,
+   "nnz": 88516,
+   "cols": 18,
+   "poly12_chain_s": 0.05524421110749245,
+   "gmres_1col_s": 2.567557181697339,
+   "gmres_iters": 400,
+   "gmres_relres": 0.07139672338962555
+  },
+  {
+   "dataset": "roman-empire",
+   "device": "cpu",
+   "dtype": "torch.float64",
+   "n": 22662,
+   "nnz": 88516,
+   "cols": 18,
+   "poly12_chain_s": 0.06228233082219958,
+   "gmres_1col_s": 3.5535332560539246,
+   "gmres_iters": 400,
+   "gmres_relres": 0.06408682036459101
+  },
+  {
+   "dataset": "tolokers",
+   "device": "cuda",
+   "dtype": "torch.float32",
+   "n": 11758,
+   "nnz": 1049758,
+   "cols": 2,
+   "poly12_chain_s": 0.0007321867160499096,
+   "gmres_1col_s": 0.6798049183562398,
+   "gmres_iters": 400,
+   "gmres_relres": 0.13783295452594757
+  },
+  {
+   "dataset": "tolokers",
+   "device": "cuda",
+   "dtype": "torch.float64",
+   "n": 11758,
+   "nnz": 1049758,
+   "cols": 2,
+   "poly12_chain_s": 0.0015653199516236782,
+   "gmres_1col_s": 0.8042094819247723,
+   "gmres_iters": 400,
+   "gmres_relres": 0.13020428176650106
+  },
+  {
+   "dataset": "tolokers",
+   "device": "cpu",
+   "dtype": "torch.float32",
+   "n": 11758,
+   "nnz": 1049758,
+   "cols": 2,
+   "poly12_chain_s": 0.36256503593176603,
+   "gmres_1col_s": 14.000998779200017,
+   "gmres_iters": 400,
+   "gmres_relres": 0.13949079811573029
+  },
+  {
+   "dataset": "tolokers",
+   "device": "cpu",
+   "dtype": "torch.float64",
+   "n": 11758,
+   "nnz": 1049758,
+   "cols": 2,
+   "poly12_chain_s": 0.3538874117657542,
+   "gmres_1col_s": 15.086017115972936,
+   "gmres_iters": 400,
+   "gmres_relres": 0.13755115713963426
+  }
+ ],
+ "notes": [
+  "torch CUDA has no sparse triangular-solve kernel: the LU path's 2P solve batches have no standard-stack GPU implementation (cuSPARSE csrsm is the specialist route, not deployed here)."
+ ],
+ "dense_lu_gpu": {
+  "ok": true,
+  "n": 22662,
+  "dtype": "complex64",
+  "factor_s": 1.1816962845623493,
+  "solve18_s": 0.06446915632113814,
+  "mem_gb": 4.108529952
+ }
+}

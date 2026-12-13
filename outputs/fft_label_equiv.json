@@ -1,0 +1,85 @@
+{
+ "what": "C7: FFT eigendecomposition-free label construction vs the dense-eigenvector construction, equivalence cross-check, plus the cov7e5 end-to-end paired t",
+ "source": "The FFT path mirrors the sharpbig branch of the cluster unit runner.",
+ "params": {
+  "delta": 0.06,
+  "lam0": 0.75,
+  "u_seed_offset": 1000,
+  "seed": 0
+ },
+ "env": {
+  "numpy": "1.26.4",
+  "torch": "2.2.2"
+ },
+ "identity": "g(L)u = U diag(g(Lambda)) U^T u = IFFT(g(lambda_k)*FFT(u)); an exact algebraic identity of the cycle circulant at every N",
+ "fft_label_parity": [
+  {
+   "n": 1000,
+   "seed": 0,
+   "delta": 0.06,
+   "lam0": 0.75,
+   "dense_eigvec_matmul": {
+    "max_abs_diff": 1.2494172363375355e-13,
+    "label_flips": 0,
+    "min_threshold_margin": 0.000262605813808019,
+    "safety_factor": 2101826404.9070222
+   },
+   "numerical_eigh": {
+    "max_abs_diff": 3.608224830031759e-15,
+    "label_flips": 0,
+    "min_threshold_margin": 0.000262605813808019,
+    "safety_factor": 72779781243.76123
+   }
+  },
+  {
+   "n": 10000,
+   "seed": 0,
+   "delta": 0.06,
+   "lam0": 0.75,
+   "dense_eigvec_matmul": {
+    "max_abs_diff": 1.2523593273527922e-12,
+    "label_flips": 0,
+    "min_threshold_margin": 4.530275159537919e-05,
+    "safety_factor": 36173924.37291866
+   },
+   "numerical_eigh": {
+    "max_abs_diff": 6.5780714209040525e-15,
+    "label_flips": 0,
+    "min_threshold_margin": 4.530275159537919e-05,
+    "safety_factor": 6886935196.753008
+   }
+  }
+ ],
+ "endtoend_paired_n5": {
+  "n_seeds": 5,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "rational_mean_auc": 0.9999122243786746,
+  "gpr_mean_auc": 0.8200387168835048,
+  "per_seed_diff_pts": [
+   18.039241,
+   18.03209,
+   17.893636,
+   17.936319,
+   18.035467
+  ],
+  "diff_mean_pts": 17.987350749516974,
+  "diff_std_pts_ddof1": 0.06781604822571412,
+  "per_seed_range_pts": [
+   17.893635906548834,
+   18.03924093481235
+  ],
+  "paired_t_ci95_pts": [
+   17.903146003934655,
+   18.071555495099293
+  ],
+  "paired_t_stat": 593.0888051332813,
+  "paired_t_pvalue": 4.8491331920174355e-11,
+  "note": "R6-2: at n=5 the bootstrap endpoints are atomized (C(9,4)=126 possible values), so +-0.05pt precision is not defensible; the per-seed range and the paired-t interval are reported instead (the effect itself is p~5e-11, beyond doubt)."
+ }
+}

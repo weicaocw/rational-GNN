@@ -1,0 +1,23 @@
+{
+ "line": 20,
+ "manifest": "manifest",
+ "cfg": {
+  "kind": "real",
+  "dataset": "minesweeper",
+  "host": "GPR-GNN",
+  "resp": "rational",
+  "split": 0,
+  "budget": 13
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.898098,
+  "spectral_params": 13,
+  "unstable": false
+ },
+ "status": "ok",
+ "seconds": 45.9
+}

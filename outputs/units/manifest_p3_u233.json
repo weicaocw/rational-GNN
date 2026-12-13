@@ -1,0 +1,21 @@
+{
+ "line": 233,
+ "manifest": "manifest_p3",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "pubmed",
+  "host": "GPR-GNN",
+  "resp": "rational",
+  "split": 3
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.8859026432037354,
+  "sec_per_step": 0.557068122185742
+ },
+ "status": "ok",
+ "seconds": 181.1
+}

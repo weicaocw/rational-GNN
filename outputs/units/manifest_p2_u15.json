@@ -1,0 +1,21 @@
+{
+ "line": 15,
+ "manifest": "manifest_p2",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "questions",
+  "host": "GPR-GNN",
+  "resp": "rational",
+  "split": 5
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.7005632531302743,
+  "sec_per_step": 0.6000237488667435
+ },
+ "status": "ok",
+ "seconds": 196.2
+}

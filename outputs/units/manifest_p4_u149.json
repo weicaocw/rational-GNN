@@ -1,0 +1,21 @@
+{
+ "line": 149,
+ "manifest": "manifest_p4",
+ "cfg": {
+  "kind": "real2",
+  "dataset": "minesweeper",
+  "resp": "ergnn",
+  "split": 9
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.88767,
+  "unstable": false,
+  "spectral_params": 32
+ },
+ "status": "ok",
+ "seconds": 27.4
+}

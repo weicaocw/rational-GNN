@@ -1,0 +1,1130 @@
+{
+ "meta": {
+  "script": "scripts/n2_checks/bridge_sweep_v2.py",
+  "task": "A0 bridge proposition v2: preregistered numerical sweep",
+  "criterion": "Preregistered criterion, frozen before the run; the computation never reads outcome files.",
+  "mode": "full",
+  "graph": "minesweeper",
+  "n": 10000,
+  "lam0": 0.75,
+  "K": 12,
+  "deltas": [
+   0.3,
+   0.2,
+   0.15,
+   0.12,
+   0.09,
+   0.06,
+   0.045,
+   0.035,
+   0.025
+  ],
+  "working_delta": 0.06,
+  "numpy_version": "1.26.4"
+ },
+ "config": {
+  "segments": {
+   "A": "Ebar>=0.447, ratio gate gap/Ebar^2 in [0.298,0.520]",
+   "B": "0.25<=Ebar<0.447, absolute gap gate |gap-F|<=0.004+2*SE",
+   "C": "Ebar<0.25, direction only (folded into R5)"
+  },
+  "nseed": {
+   "S1": 40,
+   "S2": 200,
+   "S3": 24,
+   "S4": 2000
+  }
+ },
+ "S1_ebar_anchor_check": {
+  "REPRODUCED": true,
+  "per_delta": [
+   {
+    "delta": 0.3,
+    "ebar_computed": 0.0,
+    "ebar_anchor_s4_1": 0.0,
+    "hit": true
+   },
+   {
+    "delta": 0.2,
+    "ebar_computed": 0.0019,
+    "ebar_anchor_s4_1": 0.0019,
+    "hit": true
+   },
+   {
+    "delta": 0.15,
+    "ebar_computed": 0.0179,
+    "ebar_anchor_s4_1": 0.0179,
+    "hit": true
+   },
+   {
+    "delta": 0.12,
+    "ebar_computed": 0.0624,
+    "ebar_anchor_s4_1": 0.0624,
+    "hit": true
+   },
+   {
+    "delta": 0.09,
+    "ebar_computed": 0.1783,
+    "ebar_anchor_s4_1": 0.1783,
+    "hit": true
+   },
+   {
+    "delta": 0.06,
+    "ebar_computed": 0.3963,
+    "ebar_anchor_s4_1": 0.3963,
+    "hit": true
+   },
+   {
+    "delta": 0.045,
+    "ebar_computed": 0.5389,
+    "ebar_anchor_s4_1": 0.5389,
+    "hit": true
+   },
+   {
+    "delta": 0.035,
+    "ebar_computed": 0.6417,
+    "ebar_anchor_s4_1": 0.6417,
+    "hit": true
+   },
+   {
+    "delta": 0.025,
+    "ebar_computed": 0.7472,
+    "ebar_anchor_s4_1": 0.7472,
+    "hit": true
+   }
+  ]
+ },
+ "S1_minesweeper": {
+  "latent": "gaussian",
+  "nseed": 40,
+  "points": [
+   {
+    "ds": "S1",
+    "delta": 0.3,
+    "Ebar": 0.0,
+    "Ebar2": 0.0,
+    "segment": "C",
+    "F_pred": 0.0,
+    "auc_max": 1.0,
+    "lb_Ebar2_over_pi": 0.0,
+    "ub_Ebar2_over_2": 0.0,
+    "gap_obs": 0.0,
+    "se": 0.0,
+    "gate": "direction_only",
+    "verdict": "SKIP",
+    "readout": "[R3-C SKIP] S1 delta=0.3 Ebar=0.0000<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+    "auc_obs": 1.0,
+    "sd": 0.0,
+    "n_draw": 40
+   },
+   {
+    "ds": "S1",
+    "delta": 0.2,
+    "Ebar": 0.0019,
+    "Ebar2": 3e-06,
+    "segment": "C",
+    "F_pred": 1e-06,
+    "auc_max": 0.999999,
+    "lb_Ebar2_over_pi": 1e-06,
+    "ub_Ebar2_over_2": 2e-06,
+    "gap_obs": 1e-06,
+    "se": 0.0,
+    "gate": "direction_only",
+    "verdict": "SKIP",
+    "readout": "[R3-C SKIP] S1 delta=0.2 Ebar=0.0019<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+    "auc_obs": 0.999999,
+    "sd": 1e-06,
+    "n_draw": 40
+   },
+   {
+    "ds": "S1",
+    "delta": 0.15,
+    "Ebar": 0.0179,
+    "Ebar2": 0.000321,
+    "segment": "C",
+    "F_pred": 0.000102,
+    "auc_max": 0.999898,
+    "lb_Ebar2_over_pi": 0.000102,
+    "ub_Ebar2_over_2": 0.000161,
+    "gap_obs": 9.6e-05,
+    "se": 3e-06,
+    "gate": "direction_only",
+    "verdict": "SKIP",
+    "readout": "[R3-C SKIP] S1 delta=0.15 Ebar=0.0179<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+    "auc_obs": 0.999904,
+    "sd": 2.1e-05,
+    "n_draw": 40
+   },
+   {
+    "ds": "S1",
+    "delta": 0.12,
+    "Ebar": 0.0624,
+    "Ebar2": 0.003889,
+    "segment": "C",
+    "F_pred": 0.001238,
+    "auc_max": 0.998762,
+    "lb_Ebar2_over_pi": 0.001238,
+    "ub_Ebar2_over_2": 0.001944,
+    "gap_obs": 0.001276,
+    "se": 2.6e-05,
+    "gate": "direction_only",
+    "verdict": "SKIP",
+    "readout": "[R3-C SKIP] S1 delta=0.12 Ebar=0.0624<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+    "auc_obs": 0.998724,
+    "sd": 0.000165,
+    "n_draw": 40
+   },
+   {
+    "ds": "S1",
+    "delta": 0.09,
+    "Ebar": 0.1783,
+    "Ebar2": 0.031804,
+    "segment": "C",
+    "F_pred": 0.010125,
+    "auc_max": 0.989875,
+    "lb_Ebar2_over_pi": 0.010123,
+    "ub_Ebar2_over_2": 0.015902,
+    "gap_obs": 0.010308,
+    "se": 0.000139,
+    "gate": "direction_only",
+    "verdict": "SKIP",
+    "readout": "[R3-C SKIP] S1 delta=0.09 Ebar=0.1783<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+    "auc_obs": 0.989692,
+    "sd": 0.000881,
+    "n_draw": 40
+   },
+   {
+    "ds": "S1",
+    "delta": 0.06,
+    "Ebar": 0.3963,
+    "Ebar2": 0.157085,
+    "segment": "B",
+    "F_pred": 0.05021,
+    "auc_max": 0.94979,
+    "lb_Ebar2_over_pi": 0.050002,
+    "ub_Ebar2_over_2": 0.078542,
+    "gap_obs": 0.051192,
+    "se": 0.000457,
+    "gate": "abs_gap",
+    "gate_value": 0.000983,
+    "gate_threshold": 0.004915,
+    "verdict": "PASS",
+    "readout": "[R3-B PASS] S1 delta=0.06 Ebar=0.3963: |gap-F(Ebar^2)|=0.0010 <= 0.004+2·0.0005 -> the mean-field prediction holds on the real graph within transfer error.",
+    "auc_obs": 0.948808,
+    "sd": 0.002892,
+    "n_draw": 40
+   },
+   {
+    "ds": "S1",
+    "delta": 0.045,
+    "Ebar": 0.5389,
+    "Ebar2": 0.290444,
+    "segment": "A",
+    "F_pred": 0.093803,
+    "auc_max": 0.906197,
+    "lb_Ebar2_over_pi": 0.092451,
+    "ub_Ebar2_over_2": 0.145222,
+    "gap_obs": 0.094749,
+    "se": 0.000754,
+    "gate": "ratio",
+    "gate_value": 0.3262,
+    "gate_window": [
+     0.298,
+     0.52
+    ],
+    "verdict": "PASS",
+    "readout": "[R3-A PASS] S1 delta=0.045 Ebar=0.5389: gap/Ebar^2=0.3262 in [0.298,0.520] -> the proposition's Theta(Ebar^2) constant falls inside the predicted window on the real graph.",
+    "auc_obs": 0.905251,
+    "sd": 0.004769,
+    "n_draw": 40
+   },
+   {
+    "ds": "S1",
+    "delta": 0.035,
+    "Ebar": 0.6417,
+    "Ebar2": 0.411804,
+    "segment": "A",
+    "F_pred": 0.135101,
+    "auc_max": 0.864899,
+    "lb_Ebar2_over_pi": 0.131081,
+    "ub_Ebar2_over_2": 0.205902,
+    "gap_obs": 0.136475,
+    "se": 0.000871,
+    "gate": "ratio",
+    "gate_value": 0.3314,
+    "gate_window": [
+     0.298,
+     0.52
+    ],
+    "verdict": "PASS",
+    "readout": "[R3-A PASS] S1 delta=0.035 Ebar=0.6417: gap/Ebar^2=0.3314 in [0.298,0.520] -> the proposition's Theta(Ebar^2) constant falls inside the predicted window on the real graph.",
+    "auc_obs": 0.863525,
+    "sd": 0.005506,
+    "n_draw": 40
+   },
+   {
+    "ds": "S1",
+    "delta": 0.025,
+    "Ebar": 0.7472,
+    "Ebar2": 0.558246,
+    "segment": "A",
+    "F_pred": 0.188525,
+    "auc_max": 0.811475,
+    "lb_Ebar2_over_pi": 0.177695,
+    "ub_Ebar2_over_2": 0.279123,
+    "gap_obs": 0.189449,
+    "se": 0.001162,
+    "gate": "ratio",
+    "gate_value": 0.3394,
+    "gate_window": [
+     0.298,
+     0.52
+    ],
+    "verdict": "PASS",
+    "readout": "[R3-A PASS] S1 delta=0.025 Ebar=0.7472: gap/Ebar^2=0.3394 in [0.298,0.520] -> the proposition's Theta(Ebar^2) constant falls inside the predicted window on the real graph.",
+    "auc_obs": 0.810551,
+    "sd": 0.007349,
+    "n_draw": 40
+   }
+  ],
+  "R5": {
+   "spearman": 1.0,
+   "pvalue": 0.0,
+   "verdict": "PASS",
+   "readout": "[R5 PASS] S1: Spearman(Ebar, gap)=1.0000 significantly > 0 (p=0.00e+00) -> the L2(mu-bar) projective distance is confirmed as the governing quantity."
+  },
+  "runtime_sec": 44.8
+ },
+ "S2_localized": {
+  "nseed": 200,
+  "expect": "break",
+  "points": [
+   {
+    "delta": 0.3,
+    "Ebar": 0.0,
+    "F_pred": 0.0,
+    "gap_obs": 0.0,
+    "auc_obs": 1.0,
+    "se": 0.0,
+    "mean_field_error": 0.0,
+    "breaks_0p004": false
+   },
+   {
+    "delta": 0.2,
+    "Ebar": 0.0019,
+    "F_pred": 1e-06,
+    "gap_obs": 0.00082,
+    "auc_obs": 0.99918,
+    "se": 4e-06,
+    "mean_field_error": 0.000818,
+    "breaks_0p004": false
+   },
+   {
+    "delta": 0.15,
+    "Ebar": 0.0179,
+    "F_pred": 0.000102,
+    "gap_obs": 0.064172,
+    "auc_obs": 0.935828,
+    "se": 5.8e-05,
+    "mean_field_error": 0.06407,
+    "breaks_0p004": true
+   },
+   {
+    "delta": 0.12,
+    "Ebar": 0.0624,
+    "F_pred": 0.001238,
+    "gap_obs": 0.149653,
+    "auc_obs": 0.850347,
+    "se": 0.000126,
+    "mean_field_error": 0.148415,
+    "breaks_0p004": true
+   },
+   {
+    "delta": 0.09,
+    "Ebar": 0.1783,
+    "F_pred": 0.010125,
+    "gap_obs": 0.367703,
+    "auc_obs": 0.632297,
+    "se": 0.000188,
+    "mean_field_error": 0.357578,
+    "breaks_0p004": true
+   },
+   {
+    "delta": 0.06,
+    "Ebar": 0.3963,
+    "F_pred": 0.05021,
+    "gap_obs": 0.408609,
+    "auc_obs": 0.591391,
+    "se": 0.000213,
+    "mean_field_error": 0.3584,
+    "breaks_0p004": true
+   },
+   {
+    "delta": 0.045,
+    "Ebar": 0.5389,
+    "F_pred": 0.093803,
+    "gap_obs": 0.417595,
+    "auc_obs": 0.582405,
+    "se": 0.000224,
+    "mean_field_error": 0.323792,
+    "breaks_0p004": true
+   },
+   {
+    "delta": 0.035,
+    "Ebar": 0.6417,
+    "F_pred": 0.135101,
+    "gap_obs": 0.421766,
+    "auc_obs": 0.578234,
+    "se": 0.00023,
+    "mean_field_error": 0.286665,
+    "breaks_0p004": true
+   },
+   {
+    "delta": 0.025,
+    "Ebar": 0.7472,
+    "F_pred": 0.188525,
+    "gap_obs": 0.42471,
+    "auc_obs": 0.57529,
+    "se": 0.000235,
+    "mean_field_error": 0.236184,
+    "breaks_0p004": true
+   }
+  ],
+  "max_mean_field_error": 0.3584,
+  "broke": true,
+  "much_greater_than_0p004": true,
+  "headline": {
+   "delta": 0.045,
+   "Ebar": 0.5389,
+   "F_pred": 0.093803,
+   "gap_obs": 0.417595,
+   "auc_obs": 0.582405,
+   "se": 0.000224,
+   "mean_field_error": 0.323792,
+   "breaks_0p004": true
+  },
+  "break_direction": "collapse",
+  "break_direction_note": "Direction of the breakdown is AUC collapse (gap_obs > F_pred): under the global mu-bar-optimal p-bar oracle convention, localization and heterogeneity let the negative side lobes of p-bar in the off-band region misrank many nodes, driving AUC toward chance (measurement worse than the formula). This is opposite to the AUC saturation anticipated in the prose (gap<0.01, measurement better than the formula). Both directions equally confirm that A5' is load-bearing: the formula fails without delocalization.",
+  "verdict": "PASS",
+  "readout": "[S2/S4 PASS] S2 (localization): mean-field error 0.3584, far above +-0.004 (at delta=0.045, Ebar=0.5389, gap=0.4176 vs predicted F=0.0938). The A5' load-bearing test passes: localization breaks the formula as expected.",
+  "runtime_sec": 2.8
+ },
+ "S3_nongaussian": {
+  "R4prime_note": "[R4'] S3 non-Gaussian deviation (vs Gaussian S1): Rademacher max|delta gap|=0.0020, t3 max|delta gap|=0.0063. Under spectral averaging at n=10^4, universality keeps the deviation small (0.0063 over the whole grid).",
+  "max_dev_vs_gaussian": 0.006325,
+  "rademacher": {
+   "latent": "rademacher",
+   "nseed": 24,
+   "points": [
+    {
+     "ds": "S3-rademacher",
+     "delta": 0.3,
+     "Ebar": 0.0,
+     "Ebar2": 0.0,
+     "segment": "C",
+     "F_pred": 0.0,
+     "auc_max": 1.0,
+     "lb_Ebar2_over_pi": 0.0,
+     "ub_Ebar2_over_2": 0.0,
+     "gap_obs": 0.0,
+     "se": 0.0,
+     "gate": "direction_only",
+     "verdict": "SKIP",
+     "readout": "[R3-C SKIP] S3-rademacher delta=0.3 Ebar=0.0000<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+     "auc_obs": 1.0,
+     "sd": 0.0,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.0
+    },
+    {
+     "ds": "S3-rademacher",
+     "delta": 0.2,
+     "Ebar": 0.0019,
+     "Ebar2": 3e-06,
+     "segment": "C",
+     "F_pred": 1e-06,
+     "auc_max": 0.999999,
+     "lb_Ebar2_over_pi": 1e-06,
+     "ub_Ebar2_over_2": 2e-06,
+     "gap_obs": 1e-06,
+     "se": 0.0,
+     "gate": "direction_only",
+     "verdict": "SKIP",
+     "readout": "[R3-C SKIP] S3-rademacher delta=0.2 Ebar=0.0019<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+     "auc_obs": 0.999999,
+     "sd": 1e-06,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.0
+    },
+    {
+     "ds": "S3-rademacher",
+     "delta": 0.15,
+     "Ebar": 0.0179,
+     "Ebar2": 0.000321,
+     "segment": "C",
+     "F_pred": 0.000102,
+     "auc_max": 0.999898,
+     "lb_Ebar2_over_pi": 0.000102,
+     "ub_Ebar2_over_2": 0.000161,
+     "gap_obs": 0.0001,
+     "se": 4e-06,
+     "gate": "direction_only",
+     "verdict": "SKIP",
+     "readout": "[R3-C SKIP] S3-rademacher delta=0.15 Ebar=0.0179<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+     "auc_obs": 0.9999,
+     "sd": 1.9e-05,
+     "n_draw": 24,
+     "dev_vs_gaussian": 4e-06
+    },
+    {
+     "ds": "S3-rademacher",
+     "delta": 0.12,
+     "Ebar": 0.0624,
+     "Ebar2": 0.003889,
+     "segment": "C",
+     "F_pred": 0.001238,
+     "auc_max": 0.998762,
+     "lb_Ebar2_over_pi": 0.001238,
+     "ub_Ebar2_over_2": 0.001944,
+     "gap_obs": 0.001214,
+     "se": 3.7e-05,
+     "gate": "direction_only",
+     "verdict": "SKIP",
+     "readout": "[R3-C SKIP] S3-rademacher delta=0.12 Ebar=0.0624<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+     "auc_obs": 0.998786,
+     "sd": 0.000183,
+     "n_draw": 24,
+     "dev_vs_gaussian": 6.2e-05
+    },
+    {
+     "ds": "S3-rademacher",
+     "delta": 0.09,
+     "Ebar": 0.1783,
+     "Ebar2": 0.031804,
+     "segment": "C",
+     "F_pred": 0.010125,
+     "auc_max": 0.989875,
+     "lb_Ebar2_over_pi": 0.010123,
+     "ub_Ebar2_over_2": 0.015902,
+     "gap_obs": 0.010431,
+     "se": 0.000159,
+     "gate": "direction_only",
+     "verdict": "SKIP",
+     "readout": "[R3-C SKIP] S3-rademacher delta=0.09 Ebar=0.1783<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+     "auc_obs": 0.989569,
+     "sd": 0.000781,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.000123
+    },
+    {
+     "ds": "S3-rademacher",
+     "delta": 0.06,
+     "Ebar": 0.3963,
+     "Ebar2": 0.157085,
+     "segment": "B",
+     "F_pred": 0.05021,
+     "auc_max": 0.94979,
+     "lb_Ebar2_over_pi": 0.050002,
+     "ub_Ebar2_over_2": 0.078542,
+     "gap_obs": 0.050268,
+     "se": 0.000537,
+     "gate": "abs_gap",
+     "gate_value": 5.8e-05,
+     "gate_threshold": 0.005074,
+     "verdict": "PASS",
+     "readout": "[R3-B PASS] S3-rademacher delta=0.06 Ebar=0.3963: |gap-F(Ebar^2)|=0.0001 <= 0.004+2·0.0005 -> the mean-field prediction holds on the real graph within transfer error.",
+     "auc_obs": 0.949732,
+     "sd": 0.00263,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.000924
+    },
+    {
+     "ds": "S3-rademacher",
+     "delta": 0.045,
+     "Ebar": 0.5389,
+     "Ebar2": 0.290444,
+     "segment": "A",
+     "F_pred": 0.093803,
+     "auc_max": 0.906197,
+     "lb_Ebar2_over_pi": 0.092451,
+     "ub_Ebar2_over_2": 0.145222,
+     "gap_obs": 0.093492,
+     "se": 0.001069,
+     "gate": "ratio",
+     "gate_value": 0.3219,
+     "gate_window": [
+      0.298,
+      0.52
+     ],
+     "verdict": "PASS",
+     "readout": "[R3-A PASS] S3-rademacher delta=0.045 Ebar=0.5389: gap/Ebar^2=0.3219 in [0.298,0.520] -> the proposition's Theta(Ebar^2) constant falls inside the predicted window on the real graph.",
+     "auc_obs": 0.906508,
+     "sd": 0.005236,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.001257
+    },
+    {
+     "ds": "S3-rademacher",
+     "delta": 0.035,
+     "Ebar": 0.6417,
+     "Ebar2": 0.411804,
+     "segment": "A",
+     "F_pred": 0.135101,
+     "auc_max": 0.864899,
+     "lb_Ebar2_over_pi": 0.131081,
+     "ub_Ebar2_over_2": 0.205902,
+     "gap_obs": 0.13446,
+     "se": 0.001416,
+     "gate": "ratio",
+     "gate_value": 0.3265,
+     "gate_window": [
+      0.298,
+      0.52
+     ],
+     "verdict": "PASS",
+     "readout": "[R3-A PASS] S3-rademacher delta=0.035 Ebar=0.6417: gap/Ebar^2=0.3265 in [0.298,0.520] -> the proposition's Theta(Ebar^2) constant falls inside the predicted window on the real graph.",
+     "auc_obs": 0.86554,
+     "sd": 0.006936,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.002015
+    },
+    {
+     "ds": "S3-rademacher",
+     "delta": 0.025,
+     "Ebar": 0.7472,
+     "Ebar2": 0.558246,
+     "segment": "A",
+     "F_pred": 0.188525,
+     "auc_max": 0.811475,
+     "lb_Ebar2_over_pi": 0.177695,
+     "ub_Ebar2_over_2": 0.279123,
+     "gap_obs": 0.18742,
+     "se": 0.001611,
+     "gate": "ratio",
+     "gate_value": 0.3357,
+     "gate_window": [
+      0.298,
+      0.52
+     ],
+     "verdict": "PASS",
+     "readout": "[R3-A PASS] S3-rademacher delta=0.025 Ebar=0.7472: gap/Ebar^2=0.3357 in [0.298,0.520] -> the proposition's Theta(Ebar^2) constant falls inside the predicted window on the real graph.",
+     "auc_obs": 0.81258,
+     "sd": 0.007893,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.002029
+    }
+   ],
+   "R5": {
+    "spearman": 1.0,
+    "pvalue": 0.0,
+    "verdict": "PASS",
+    "readout": "[R5 PASS] S3-rademacher: Spearman(Ebar, gap)=1.0000 significantly > 0 (p=0.00e+00) -> the L2(mu-bar) projective distance is confirmed as the governing quantity."
+   },
+   "runtime_sec": 26.0,
+   "max_dev_vs_gaussian": 0.002029
+  },
+  "t3": {
+   "latent": "t3",
+   "nseed": 24,
+   "points": [
+    {
+     "ds": "S3-t3",
+     "delta": 0.3,
+     "Ebar": 0.0,
+     "Ebar2": 0.0,
+     "segment": "C",
+     "F_pred": 0.0,
+     "auc_max": 1.0,
+     "lb_Ebar2_over_pi": 0.0,
+     "ub_Ebar2_over_2": 0.0,
+     "gap_obs": 0.0,
+     "se": 0.0,
+     "gate": "direction_only",
+     "verdict": "SKIP",
+     "readout": "[R3-C SKIP] S3-t3 delta=0.3 Ebar=0.0000<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+     "auc_obs": 1.0,
+     "sd": 0.0,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.0
+    },
+    {
+     "ds": "S3-t3",
+     "delta": 0.2,
+     "Ebar": 0.0019,
+     "Ebar2": 3e-06,
+     "segment": "C",
+     "F_pred": 1e-06,
+     "auc_max": 0.999999,
+     "lb_Ebar2_over_pi": 1e-06,
+     "ub_Ebar2_over_2": 2e-06,
+     "gap_obs": 1e-06,
+     "se": 0.0,
+     "gate": "direction_only",
+     "verdict": "SKIP",
+     "readout": "[R3-C SKIP] S3-t3 delta=0.2 Ebar=0.0019<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+     "auc_obs": 0.999999,
+     "sd": 1e-06,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.0
+    },
+    {
+     "ds": "S3-t3",
+     "delta": 0.15,
+     "Ebar": 0.0179,
+     "Ebar2": 0.000321,
+     "segment": "C",
+     "F_pred": 0.000102,
+     "auc_max": 0.999898,
+     "lb_Ebar2_over_pi": 0.000102,
+     "ub_Ebar2_over_2": 0.000161,
+     "gap_obs": 0.00012,
+     "se": 6e-06,
+     "gate": "direction_only",
+     "verdict": "SKIP",
+     "readout": "[R3-C SKIP] S3-t3 delta=0.15 Ebar=0.0179<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+     "auc_obs": 0.99988,
+     "sd": 2.8e-05,
+     "n_draw": 24,
+     "dev_vs_gaussian": 2.4e-05
+    },
+    {
+     "ds": "S3-t3",
+     "delta": 0.12,
+     "Ebar": 0.0624,
+     "Ebar2": 0.003889,
+     "segment": "C",
+     "F_pred": 0.001238,
+     "auc_max": 0.998762,
+     "lb_Ebar2_over_pi": 0.001238,
+     "ub_Ebar2_over_2": 0.001944,
+     "gap_obs": 0.001463,
+     "se": 3.3e-05,
+     "gate": "direction_only",
+     "verdict": "SKIP",
+     "readout": "[R3-C SKIP] S3-t3 delta=0.12 Ebar=0.0624<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+     "auc_obs": 0.998537,
+     "sd": 0.000161,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.000187
+    },
+    {
+     "ds": "S3-t3",
+     "delta": 0.09,
+     "Ebar": 0.1783,
+     "Ebar2": 0.031804,
+     "segment": "C",
+     "F_pred": 0.010125,
+     "auc_max": 0.989875,
+     "lb_Ebar2_over_pi": 0.010123,
+     "ub_Ebar2_over_2": 0.015902,
+     "gap_obs": 0.011253,
+     "se": 0.000185,
+     "gate": "direction_only",
+     "verdict": "SKIP",
+     "readout": "[R3-C SKIP] S3-t3 delta=0.09 Ebar=0.1783<0.25: ratio/gap gate not applied (the gap is dominated by +-0.004 noise); directional evidence folded into the R5 Spearman test.",
+     "auc_obs": 0.988747,
+     "sd": 0.000907,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.000945
+    },
+    {
+     "ds": "S3-t3",
+     "delta": 0.06,
+     "Ebar": 0.3963,
+     "Ebar2": 0.157085,
+     "segment": "B",
+     "F_pred": 0.05021,
+     "auc_max": 0.94979,
+     "lb_Ebar2_over_pi": 0.050002,
+     "ub_Ebar2_over_2": 0.078542,
+     "gap_obs": 0.05358,
+     "se": 0.000633,
+     "gate": "abs_gap",
+     "gate_value": 0.003371,
+     "gate_threshold": 0.005267,
+     "verdict": "PASS",
+     "readout": "[R3-B PASS] S3-t3 delta=0.06 Ebar=0.3963: |gap-F(Ebar^2)|=0.0034 <= 0.004+2·0.0006 -> the mean-field prediction holds on the real graph within transfer error.",
+     "auc_obs": 0.94642,
+     "sd": 0.003103,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.002388
+    },
+    {
+     "ds": "S3-t3",
+     "delta": 0.045,
+     "Ebar": 0.5389,
+     "Ebar2": 0.290444,
+     "segment": "A",
+     "F_pred": 0.093803,
+     "auc_max": 0.906197,
+     "lb_Ebar2_over_pi": 0.092451,
+     "ub_Ebar2_over_2": 0.145222,
+     "gap_obs": 0.098759,
+     "se": 0.000915,
+     "gate": "ratio",
+     "gate_value": 0.34,
+     "gate_window": [
+      0.298,
+      0.52
+     ],
+     "verdict": "PASS",
+     "readout": "[R3-A PASS] S3-t3 delta=0.045 Ebar=0.5389: gap/Ebar^2=0.3400 in [0.298,0.520] -> the proposition's Theta(Ebar^2) constant falls inside the predicted window on the real graph.",
+     "auc_obs": 0.901241,
+     "sd": 0.004484,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.00401
+    },
+    {
+     "ds": "S3-t3",
+     "delta": 0.035,
+     "Ebar": 0.6417,
+     "Ebar2": 0.411804,
+     "segment": "A",
+     "F_pred": 0.135101,
+     "auc_max": 0.864899,
+     "lb_Ebar2_over_pi": 0.131081,
+     "ub_Ebar2_over_2": 0.205902,
+     "gap_obs": 0.141555,
+     "se": 0.001191,
+     "gate": "ratio",
+     "gate_value": 0.3437,
+     "gate_window": [
+      0.298,
+      0.52
+     ],
+     "verdict": "PASS",
+     "readout": "[R3-A PASS] S3-t3 delta=0.035 Ebar=0.6417: gap/Ebar^2=0.3437 in [0.298,0.520] -> the proposition's Theta(Ebar^2) constant falls inside the predicted window on the real graph.",
+     "auc_obs": 0.858445,
+     "sd": 0.005835,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.00508
+    },
+    {
+     "ds": "S3-t3",
+     "delta": 0.025,
+     "Ebar": 0.7472,
+     "Ebar2": 0.558246,
+     "segment": "A",
+     "F_pred": 0.188525,
+     "auc_max": 0.811475,
+     "lb_Ebar2_over_pi": 0.177695,
+     "ub_Ebar2_over_2": 0.279123,
+     "gap_obs": 0.195774,
+     "se": 0.001542,
+     "gate": "ratio",
+     "gate_value": 0.3507,
+     "gate_window": [
+      0.298,
+      0.52
+     ],
+     "verdict": "PASS",
+     "readout": "[R3-A PASS] S3-t3 delta=0.025 Ebar=0.7472: gap/Ebar^2=0.3507 in [0.298,0.520] -> the proposition's Theta(Ebar^2) constant falls inside the predicted window on the real graph.",
+     "auc_obs": 0.804226,
+     "sd": 0.007554,
+     "n_draw": 24,
+     "dev_vs_gaussian": 0.006325
+    }
+   ],
+   "R5": {
+    "spearman": 1.0,
+    "pvalue": 0.0,
+    "verdict": "PASS",
+    "readout": "[R5 PASS] S3-t3: Spearman(Ebar, gap)=1.0000 significantly > 0 (p=0.00e+00) -> the L2(mu-bar) projective distance is confirmed as the governing quantity."
+   },
+   "runtime_sec": 25.6,
+   "max_dev_vs_gaussian": 0.006325
+  }
+ },
+ "S4_sick_delocal_heterogeneous": {
+  "n": 1024,
+  "same_spectrum_as_healthy": true,
+  "sick": {
+   "nseed": 2000,
+   "expect": "break",
+   "points": [
+    {
+     "delta": 0.3,
+     "Ebar": 0.0,
+     "F_pred": 0.0,
+     "gap_obs": 0.0,
+     "auc_obs": 1.0,
+     "se": 0.0,
+     "mean_field_error": 0.0,
+     "breaks_0p004": false
+    },
+    {
+     "delta": 0.2,
+     "Ebar": 0.0012,
+     "F_pred": 0.0,
+     "gap_obs": 1.2e-05,
+     "auc_obs": 0.999988,
+     "se": 0.0,
+     "mean_field_error": 1.2e-05,
+     "breaks_0p004": false
+    },
+    {
+     "delta": 0.15,
+     "Ebar": 0.0121,
+     "F_pred": 4.7e-05,
+     "gap_obs": 0.00763,
+     "auc_obs": 0.99237,
+     "se": 4.5e-05,
+     "mean_field_error": 0.007583,
+     "breaks_0p004": true
+    },
+    {
+     "delta": 0.12,
+     "Ebar": 0.045,
+     "F_pred": 0.000645,
+     "gap_obs": 0.075895,
+     "auc_obs": 0.924105,
+     "se": 0.000123,
+     "mean_field_error": 0.07525,
+     "breaks_0p004": true
+    },
+    {
+     "delta": 0.09,
+     "Ebar": 0.1411,
+     "F_pred": 0.006341,
+     "gap_obs": 0.105994,
+     "auc_obs": 0.894006,
+     "se": 0.000159,
+     "mean_field_error": 0.099653,
+     "breaks_0p004": true
+    },
+    {
+     "delta": 0.06,
+     "Ebar": 0.3479,
+     "F_pred": 0.038631,
+     "gap_obs": 0.155089,
+     "auc_obs": 0.844911,
+     "se": 0.00024,
+     "mean_field_error": 0.116458,
+     "breaks_0p004": true
+    },
+    {
+     "delta": 0.045,
+     "Ebar": 0.4956,
+     "F_pred": 0.078983,
+     "gap_obs": 0.197636,
+     "auc_obs": 0.802364,
+     "se": 0.000304,
+     "mean_field_error": 0.118653,
+     "breaks_0p004": true
+    },
+    {
+     "delta": 0.035,
+     "Ebar": 0.6057,
+     "F_pred": 0.119584,
+     "gap_obs": 0.233799,
+     "auc_obs": 0.766201,
+     "se": 0.000366,
+     "mean_field_error": 0.114215,
+     "breaks_0p004": true
+    },
+    {
+     "delta": 0.025,
+     "Ebar": 0.7208,
+     "F_pred": 0.173912,
+     "gap_obs": 0.277139,
+     "auc_obs": 0.722861,
+     "se": 0.000404,
+     "mean_field_error": 0.103227,
+     "breaks_0p004": true
+    }
+   ],
+   "max_mean_field_error": 0.118653,
+   "broke": true,
+   "much_greater_than_0p004": true,
+   "headline": {
+    "delta": 0.045,
+    "Ebar": 0.4956,
+    "F_pred": 0.078983,
+    "gap_obs": 0.197636,
+    "auc_obs": 0.802364,
+    "se": 0.000304,
+    "mean_field_error": 0.118653,
+    "breaks_0p004": true
+   },
+   "break_direction": "collapse",
+   "break_direction_note": "Direction of the breakdown is AUC collapse (gap_obs > F_pred): under the global mu-bar-optimal p-bar oracle convention, localization and heterogeneity let the negative side lobes of p-bar in the off-band region misrank many nodes, driving AUC toward chance (measurement worse than the formula). This is opposite to the AUC saturation anticipated in the prose (gap<0.01, measurement better than the formula). Both directions equally confirm that A5' is load-bearing: the formula fails without delocalization.",
+   "verdict": "PASS",
+   "readout": "[S2/S4 PASS] S4 (SICK): mean-field error 0.1187, far above +-0.004 (at delta=0.045, Ebar=0.4956, gap=0.1976 vs predicted F=0.0790). The A5' load-bearing test passes: the failure mode breaks the formula as expected.",
+   "runtime_sec": 10.1
+  },
+  "healthy_reference": {
+   "nseed": 2000,
+   "expect": "fit",
+   "points": [
+    {
+     "delta": 0.3,
+     "Ebar": 0.0,
+     "F_pred": 0.0,
+     "gap_obs": 0.0,
+     "auc_obs": 1.0,
+     "se": 0.0,
+     "mean_field_error": 0.0,
+     "breaks_0p004": false
+    },
+    {
+     "delta": 0.2,
+     "Ebar": 0.0012,
+     "F_pred": 0.0,
+     "gap_obs": 1e-06,
+     "auc_obs": 0.999999,
+     "se": 0.0,
+     "mean_field_error": 1e-06,
+     "breaks_0p004": false
+    },
+    {
+     "delta": 0.15,
+     "Ebar": 0.0121,
+     "F_pred": 4.7e-05,
+     "gap_obs": 6.2e-05,
+     "auc_obs": 0.999938,
+     "se": 1e-06,
+     "mean_field_error": 1.5e-05,
+     "breaks_0p004": false
+    },
+    {
+     "delta": 0.12,
+     "Ebar": 0.045,
+     "F_pred": 0.000645,
+     "gap_obs": 0.000722,
+     "auc_obs": 0.999278,
+     "se": 8e-06,
+     "mean_field_error": 7.8e-05,
+     "breaks_0p004": false
+    },
+    {
+     "delta": 0.09,
+     "Ebar": 0.1411,
+     "F_pred": 0.006341,
+     "gap_obs": 0.006732,
+     "auc_obs": 0.993268,
+     "se": 4.8e-05,
+     "mean_field_error": 0.000391,
+     "breaks_0p004": false
+    },
+    {
+     "delta": 0.06,
+     "Ebar": 0.3479,
+     "F_pred": 0.038631,
+     "gap_obs": 0.039412,
+     "auc_obs": 0.960588,
+     "se": 0.000188,
+     "mean_field_error": 0.000781,
+     "breaks_0p004": false
+    },
+    {
+     "delta": 0.045,
+     "Ebar": 0.4956,
+     "F_pred": 0.078983,
+     "gap_obs": 0.080153,
+     "auc_obs": 0.919847,
+     "se": 0.000322,
+     "mean_field_error": 0.00117,
+     "breaks_0p004": false
+    },
+    {
+     "delta": 0.035,
+     "Ebar": 0.6057,
+     "F_pred": 0.119584,
+     "gap_obs": 0.120414,
+     "auc_obs": 0.879586,
+     "se": 0.000437,
+     "mean_field_error": 0.00083,
+     "breaks_0p004": false
+    },
+    {
+     "delta": 0.025,
+     "Ebar": 0.7208,
+     "F_pred": 0.173912,
+     "gap_obs": 0.175415,
+     "auc_obs": 0.824585,
+     "se": 0.000538,
+     "mean_field_error": 0.001503,
+     "breaks_0p004": false
+    }
+   ],
+   "max_mean_field_error": 0.001503,
+   "broke": false,
+   "much_greater_than_0p004": false,
+   "headline": {
+    "delta": 0.025,
+    "Ebar": 0.7208,
+    "F_pred": 0.173912,
+    "gap_obs": 0.175415,
+    "auc_obs": 0.824585,
+    "se": 0.000538,
+    "mean_field_error": 0.001503,
+    "breaks_0p004": false
+   },
+   "break_direction": "collapse",
+   "break_direction_note": "Direction of the breakdown is AUC collapse (gap_obs > F_pred): under the global mu-bar-optimal p-bar oracle convention, localization and heterogeneity let the negative side lobes of p-bar in the off-band region misrank many nodes, driving AUC toward chance (measurement worse than the formula). This is opposite to the AUC saturation anticipated in the prose (gap<0.01, measurement better than the formula). Both directions equally confirm that A5' is load-bearing: the formula fails without delocalization.",
+   "verdict": "PASS",
+   "readout": "[S4-ref PASS] S4-ref (HEALTHY): mean-field error 0.0015 <= +-0.004. With the same spectrum, same mu-bar and same PR the formula agrees, confirming that the breakdown comes from heterogeneous pairing rather than the spectrum itself (the negative control for the A5' load-bearing test).",
+   "runtime_sec": 9.9
+  }
+ },
+ "summary": {
+  "total_gates": 8,
+  "passed": 8,
+  "pass_rate": 1.0,
+  "gate_list": [
+   {
+    "name": "S1 abs_gap δ=0.06",
+    "verdict": "PASS"
+   },
+   {
+    "name": "S1 ratio δ=0.045",
+    "verdict": "PASS"
+   },
+   {
+    "name": "S1 ratio δ=0.035",
+    "verdict": "PASS"
+   },
+   {
+    "name": "S1 ratio δ=0.025",
+    "verdict": "PASS"
+   },
+   {
+    "name": "S1 R5",
+    "verdict": "PASS"
+   },
+   {
+    "name": "S2 breakdown gate",
+    "verdict": "PASS"
+   },
+   {
+    "name": "S4 breakdown gate",
+    "verdict": "PASS"
+   },
+   {
+    "name": "S4-ref HEALTHY control agrees",
+    "verdict": "PASS"
+   }
+  ],
+  "failures": [],
+  "S1_fit_gates": {
+   "pass_": 4,
+   "total": 4,
+   "fail_readouts": []
+  },
+  "working_point_verdict": "Operating point delta=0.06 (Ebar=0.3963, band B absolute gap gate): |gap-F|=0.000983 vs a threshold of 0.004915 -> PASS (gap_obs=0.051192, F_pred=0.05021, SE=0.000457).",
+  "working_point_pass": true,
+  "controls_break": {
+   "S2": "PASS",
+   "S4": "PASS",
+   "healthy_reference_fit": true
+  },
+  "S1_ebar_anchor_reproduced": true,
+  "go_nogo_sweep_side": "Sweep-side summary: the four real-graph A/B agreement gates pass, the R5 monotonicity test passes (rho=1.0), and the operating point delta=0.06 passes the band B gate. Both load-bearing breakdown controls (S2/S4) break as predicted while the HEALTHY reference agrees, and the Ebar(delta) anchor reproduces. The sweep side raises no objection.",
+  "honesty_caveats": [
+   "The S2/S4 breakdown gates pass (mean-field error far above +-0.004), but the direction is AUC collapse (gap_obs > F_pred, measurement worse than the formula) rather than the AUC saturation anticipated in the prose (Ebar>=0.4 with gap<0.01, measurement better than the formula). The cause is that the sweep uses a single global mu-bar-optimal p-bar whose sharp-delta side lobes misrank many localized or heterogeneous nodes in the off-band region. Both directions confirm that A5' is load-bearing; the 'gap<0.01' wording is imprecise for the global-oracle convention.",
+   "Ebar depends only on the spectrum (mu-bar is uniform on it and independent of U). S2 therefore uses the Minesweeper spectrum with U=I and shares S1's Ebar(delta), while S4 uses a synthetic spectrum with its own Ebar(delta). The breakdown is driven by U (pairing/localization) rather than by Ebar, which isolates the A5' assumption directly.",
+   "The Ebar(delta) table for S1/S2/S3 is reproduced from S1 as an anchor check; S4's Ebar(delta) comes from its own synthetic spectrum and is not anchored to it."
+  ],
+  "note": "This script reports only the sweep-side outcome; it does not make the final decision."
+ }
+}

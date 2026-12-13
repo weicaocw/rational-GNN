@@ -1,0 +1,23 @@
+{
+ "line": 148,
+ "manifest": "manifest_p7",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "minesweeper",
+  "host": "BernNet",
+  "resp": "native",
+  "split": 8,
+  "lr": 0.001,
+  "dropout": 0.5
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.907692,
+  "sec_per_step": 0.49186207923382225
+ },
+ "status": "ok",
+ "seconds": 159.3
+}

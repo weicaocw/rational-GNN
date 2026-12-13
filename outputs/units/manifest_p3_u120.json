@@ -1,0 +1,21 @@
+{
+ "line": 120,
+ "manifest": "manifest_p3",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "cora",
+  "host": "GPR-GNN",
+  "resp": "native",
+  "split": 0
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.8044280409812927,
+  "sec_per_step": 0.019499187057596505
+ },
+ "status": "ok",
+ "seconds": 36.5
+}

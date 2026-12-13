@@ -1,0 +1,23 @@
+{
+ "line": 44,
+ "manifest": "manifest",
+ "cfg": {
+  "kind": "real",
+  "dataset": "minesweeper",
+  "host": "BernNet",
+  "resp": "native",
+  "split": 2,
+  "budget": 13
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.896716,
+  "spectral_params": 13,
+  "unstable": false
+ },
+ "status": "ok",
+ "seconds": 85.0
+}

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "aaa-gnn"
+version = "0.1.0"
+description = "Learnable rational spectral filters for GNNs, initialized by the AAA algorithm (W0 CPU prototype)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    # torch <= 2.2.2 is the last release with macOS x86_64 wheels (dev machine is Intel mac);
+    # linux (GPU cloud box) gets a current torch instead.
+    "torch>=2.2,<2.3; sys_platform == 'darwin'",
+    "torch>=2.4; sys_platform == 'linux'",
+    "numpy>=1.26,<2.0",
+    "scipy>=1.15,<1.16",
+    "matplotlib>=3.8",
+    "pytest>=8.0",
+]
+
+[project.optional-dependencies]
+graphs = ["torch_geometric", "ogb"]
+gates = ["mpmath>=1.3"]  # high-precision certificate gates under scripts/n2_checks/
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aaa_gnn"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]

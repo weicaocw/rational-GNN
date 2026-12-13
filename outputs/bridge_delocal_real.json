@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "script": "scripts/n2_checks/bridge_delocal_real.py",
+  "purpose": "delocalization audit 1/4: real-graph row-side statistics",
+  "reconstructs": "internal note §8.2 audit_deloc_real.py (lost scratchpad)",
+  "source_docs": [
+   "internal note §3(d)/§4.1/§6(v)",
+   "internal note §7.3 item 21"
+  ],
+  "graph": "minesweeper",
+  "n": 10000,
+  "lam0": 0.75,
+  "delta": 0.06,
+  "K": 12,
+  "npz": "data/eigh_cache/minesweeper.npz",
+  "numpy_version": "1.26.4",
+  "runtime_sec": 9.16
+ },
+ "formal_numbers_for_sec6v": {
+  "mean_abs_rho_dev": 0.0059084239490420735,
+  "sd_cos": 0.008302111007905783,
+  "max_cos": 0.9413745651171308,
+  "mass_ratio_v0_over_vbar": 0.06774982919151547
+ },
+ "metrics": {
+  "mean_abs_rho_dev": 0.0059084239490420735,
+  "sd_cos": 0.008302111007905783,
+  "max_cos": 0.9413745651171308,
+  "mass_ratio_v0_over_vbar": 0.06774982919151547,
+  "Ebar": 0.39633925668186587,
+  "kappa": 352.3871094751734,
+  "v0": 0.0028376593124609336,
+  "vbar": 0.041884375891774246,
+  "rho_bar": 0.9181041300489102,
+  "cos_bar_sqrt_1_minus_Ebar2": 0.9181041300489101,
+  "tau2_max_massdev": 0.9322501708084845,
+  "max_abs_rho_dev": 0.18034824562510499,
+  "max_abs_cos_dev": 0.10032848172227238,
+  "min_cos": 0.8177756483266377,
+  "mean_cos": 0.9224995230289417,
+  "tau_lower_from_mass_ratio": 0.9322501708084845
+ },
+ "transfer_error_surrogate": {
+  "auc_lipschitz_at_rho_bar": 0.5918307517354503,
+  "lip_times_mean_abs_rho_dev": 0.0034967869873333084,
+  "sd_cos_as_proxy": 0.008302111007905783,
+  "NOTE": "transfer bound ≈0.008 in §6(v) rests on the averaged-dispersion transfer lemma (Lemma A5'-avg) whose C1,C2 are NOT yet written out (internal note line 159); numbers here are reproducible surrogates only."
+ },
+ "reproduction_gate": {
+  "REPRODUCED": true,
+  "checks": {
+   "mean_abs_rho_dev": {
+    "computed": 0.0059084239490420735,
+    "anchor": 0.006,
+    "tol": 0.001,
+    "hit": true
+   },
+   "sd_cos": {
+    "computed": 0.008302111007905783,
+    "anchor": 0.008,
+    "tol": 0.001,
+    "hit": true
+   },
+   "max_cos": {
+    "computed": 0.9413745651171308,
+    "anchor": 0.941,
+    "tol": 0.002,
+    "hit": true
+   },
+   "mass_ratio_v0_over_vbar": {
+    "computed": 0.06774982919151547,
+    "anchor": 0.068,
+    "tol": 0.002,
+    "hit": true
+   },
+   "Ebar": {
+    "computed": 0.39633925668186587,
+    "anchor": 0.3963,
+    "tol": 0.002,
+    "hit": true
+   },
+   "kappa": {
+    "computed": 352.3871094751734,
+    "anchor": 352.0,
+    "tol": 5.0,
+    "hit": true
+   },
+   "v0": {
+    "computed": 0.0028376593124609336,
+    "anchor": 0.00284,
+    "tol": 0.0005,
+    "hit": true
+   },
+   "tau2_max_massdev": {
+    "computed": 0.9322501708084845,
+    "anchor": 0.932,
+    "tol": 0.003,
+    "hit": true
+   },
+   "max_abs_rho_dev": {
+    "computed": 0.18034824562510499,
+    "anchor": 0.18,
+    "tol": 0.003,
+    "hit": true
+   },
+   "max_abs_cos_dev": {
+    "computed": 0.10032848172227238,
+    "anchor": 0.1,
+    "tol": 0.003,
+    "hit": true
+   }
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "machine": "local Intel mac, CPU (same as internal note figures)",
+  "cols": 0
+ },
+ "datasets": [
+  {
+   "dataset": "roman-empire",
+   "n": 22662,
+   "nnz_L": 88516,
+   "mean_degree": 3.905921807430942,
+   "cols": 18,
+   "poles": 3,
+   "z": [
+    [
+     1.9401060036131061,
+     1.1707476841219604
+    ],
+    [
+     1.415639728799576,
+     0.8950241201227649
+    ],
+    [
+     0.9187658862549017,
+     1.0411478921803037
+    ]
+   ],
+   "per_pole": [
+    {
+     "k": 0,
+     "factor_s": 0.030933752966423828,
+     "solve_fwd_s": 0.02436216132870565,
+     "solve_bwd_s": 0.02394637803081423,
+     "nnz_LU": 241072,
+     "fill_factor": 2.723485019657463,
+     "mem_LU_MB": 3.857152
+    },
+    {
+     "k": 1,
+     "factor_s": 0.03328454401344061,
+     "solve_fwd_s": 0.021205605706200004,
+     "solve_bwd_s": 0.022907823983890314,
+     "nnz_LU": 241072,
+     "fill_factor": 2.723485019657463,
+     "mem_LU_MB": 3.857152
+    },
+    {
+     "k": 2,
+     "factor_s": 0.03011854935903102,
+     "solve_fwd_s": 0.02591036066102485,
+     "solve_bwd_s": 0.022848643634157877,
+     "nnz_LU": 241072,
+     "fill_factor": 2.723485019657463,
+     "mem_LU_MB": 3.857152
+    }
+   ],
+   "per_step_factor_s": 0.09433684633889546,
+   "per_step_solve_s": 0.14118097334479293,
+   "gmres": {
+    "cols_measured": 4,
+    "time_s": 0.13295818900223821,
+    "iters_mean": 19.0,
+    "per_step_extrapolated_s": 3.589871103060432
+   },
+   "poly12_matvec_s": 0.036372272026104234,
+   "e2e_s_per_step": {
+    "rational": 0.49500090689398346,
+    "gpr": 0.8267295442987234
+   }
+  }
+ ],
+ "gmres_parity": {
+  "dataset": "cora",
+  "fwd_maxdiff": 1.0334663125277643e-09,
+  "grad_maxreldiff": 4.283818893398282e-09
+ }
+}

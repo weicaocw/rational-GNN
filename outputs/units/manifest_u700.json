@@ -1,0 +1,22 @@
+{
+ "line": 700,
+ "manifest": "manifest",
+ "cfg": {
+  "kind": "sharp",
+  "graph": "cycle",
+  "target": "comb",
+  "delta": 0.5,
+  "resp": "gpr",
+  "seed": 0
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.9994389684419749,
+  "unstable": false
+ },
+ "status": "ok",
+ "seconds": 42.2
+}

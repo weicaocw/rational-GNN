@@ -1,0 +1,21 @@
+{
+ "line": 178,
+ "manifest": "manifest_p3",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "citeseer",
+  "host": "BernNet",
+  "resp": "native",
+  "split": 8
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.6531531810760498,
+  "sec_per_step": 0.12432036368157777
+ },
+ "status": "ok",
+ "seconds": 48.2
+}

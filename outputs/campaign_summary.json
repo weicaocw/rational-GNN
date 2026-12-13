@@ -1,0 +1,1467 @@
+{
+ "groups": {
+  "('eigprep',)": {
+   "n": 3,
+   "mean": null,
+   "std": null
+  },
+  "('matvec', 'actor', 'BernNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.32717105448246003,
+   "std": 0.009474821212658567
+  },
+  "('matvec', 'actor', 'ChebNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.3215789496898651,
+   "std": 0.007354314555046347
+  },
+  "('matvec', 'actor', 'GPR-GNN', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.34138157963752747,
+   "std": 0.007469059249362161
+  },
+  "('matvec', 'actor', 'GPR-GNN', 'rational', 0.05)": {
+   "n": 10,
+   "mean": 0.32506578862667085,
+   "std": 0.009979421706251077
+  },
+  "('matvec', 'amazon-ratings', 'BernNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.4868691861629486,
+   "std": 0.005237642394132252
+  },
+  "('matvec', 'amazon-ratings', 'BernNet', 'rational', 0.05)": {
+   "n": 10,
+   "mean": 0.4854483067989349,
+   "std": 0.007257012918223851
+  },
+  "('matvec', 'amazon-ratings', 'ChebNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.4851216733455658,
+   "std": 0.005367297747311295
+  },
+  "('matvec', 'amazon-ratings', 'GPR-GNN', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.46913278102874756,
+   "std": 0.009817946175866182
+  },
+  "('matvec', 'amazon-ratings', 'GPR-GNN', 'rational', 0.05)": {
+   "n": 10,
+   "mean": 0.4854483067989349,
+   "std": 0.007257012918223851
+  },
+  "('matvec', 'chameleon-f', 'BernNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.3588610142469406,
+   "std": 0.03260161646662036
+  },
+  "('matvec', 'chameleon-f', 'ChebNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.37627573013305665,
+   "std": 0.03429029097230041
+  },
+  "('matvec', 'chameleon-f', 'GPR-GNN', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.34934469759464265,
+   "std": 0.03629411786894837
+  },
+  "('matvec', 'chameleon-f', 'GPR-GNN', 'rational', 0.05)": {
+   "n": 10,
+   "mean": 0.35975041091442106,
+   "std": 0.0402196583571456
+  },
+  "('matvec', 'citeseer', 'BernNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.6599099159240722,
+   "std": 0.0211306701377389
+  },
+  "('matvec', 'citeseer', 'ChebNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.6444444417953491,
+   "std": 0.015338866260070602
+  },
+  "('matvec', 'citeseer', 'GPR-GNN', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.6638138115406036,
+   "std": 0.022972986316371898
+  },
+  "('matvec', 'citeseer', 'GPR-GNN', 'rational', 0.05)": {
+   "n": 10,
+   "mean": 0.6920420467853546,
+   "std": 0.0133363348111525
+  },
+  "('matvec', 'cora', 'BernNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.8487084865570068,
+   "std": 0.015325882599944546
+  },
+  "('matvec', 'cora', 'ChebNet', 'native', 0.05)": {
+   "n": 90,
+   "mean": 0.7324928217464023,
+   "std": 0.04399894623667688
+  },
+  "('matvec', 'cora', 'GPR-GNN', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.8343173444271088,
+   "std": 0.019557201862339745
+  },
+  "('matvec', 'cora', 'GPR-GNN', 'rational', 0.05)": {
+   "n": 10,
+   "mean": 0.8540590345859528,
+   "std": 0.00981334888723587
+  },
+  "('matvec', 'minesweeper', 'BernNet', 'native', 0.05)": {
+   "n": 80,
+   "mean": 0.9012579875,
+   "std": 0.004939954995983642
+  },
+  "('matvec', 'minesweeper', 'ChebNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.8910615,
+   "std": 0.0050182159230148715
+  },
+  "('matvec', 'minesweeper', 'GPR-GNN', 'native', 0.05)": {
+   "n": 80,
+   "mean": 0.8886291374999999,
+   "std": 0.01778891436944913
+  },
+  "('matvec', 'minesweeper', 'GPR-GNN', 'rational', 0.05)": {
+   "n": 80,
+   "mean": 0.90114655,
+   "std": 0.004757776552392939
+  },
+  "('matvec', 'pubmed', 'BernNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.8954614639282227,
+   "std": 0.00596144487657882
+  },
+  "('matvec', 'pubmed', 'ChebNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.8891480743885041,
+   "std": 0.006026588450700086
+  },
+  "('matvec', 'pubmed', 'GPR-GNN', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.8906693816184997,
+   "std": 0.005577858998975517
+  },
+  "('matvec', 'pubmed', 'GPR-GNN', 'rational', 0.05)": {
+   "n": 10,
+   "mean": 0.8873732209205627,
+   "std": 0.005006949919595598
+  },
+  "('matvec', 'questions', 'BernNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.7382991233153778,
+   "std": 0.010533655604594528
+  },
+  "('matvec', 'questions', 'BernNet', 'rational', 0.05)": {
+   "n": 10,
+   "mean": 0.7108363021779736,
+   "std": 0.021153258303708695
+  },
+  "('matvec', 'questions', 'ChebNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.7588972291039899,
+   "std": 0.01068198865902523
+  },
+  "('matvec', 'questions', 'GPR-GNN', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.7370333449547342,
+   "std": 0.018699819017398547
+  },
+  "('matvec', 'questions', 'GPR-GNN', 'rational', 0.05)": {
+   "n": 10,
+   "mean": 0.7108363021779737,
+   "std": 0.021153258303708695
+  },
+  "('matvec', 'roman-empire', 'BernNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.7278326869010925,
+   "std": 0.006090582907727575
+  },
+  "('matvec', 'roman-empire', 'BernNet', 'rational', 0.01)": {
+   "n": 10,
+   "mean": 0.7207024455070495,
+   "std": 0.00805050361679376
+  },
+  "('matvec', 'roman-empire', 'BernNet', 'rational', 0.05)": {
+   "n": 10,
+   "mean": 0.7216201901435852,
+   "std": 0.005858362797084275
+  },
+  "('matvec', 'roman-empire', 'ChebNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.7261383652687072,
+   "std": 0.007253796572836488
+  },
+  "('matvec', 'roman-empire', 'GPR-GNN', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.7205435931682587,
+   "std": 0.004647599549416325
+  },
+  "('matvec', 'roman-empire', 'GPR-GNN', 'rational', 0.01)": {
+   "n": 10,
+   "mean": 0.7207024455070495,
+   "std": 0.00805050361679376
+  },
+  "('matvec', 'roman-empire', 'GPR-GNN', 'rational', 0.05)": {
+   "n": 10,
+   "mean": 0.7216201901435852,
+   "std": 0.005858362797084275
+  },
+  "('matvec', 'squirrel-f', 'BernNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.3253883391618729,
+   "std": 0.027893918091070797
+  },
+  "('matvec', 'squirrel-f', 'ChebNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.32392087280750276,
+   "std": 0.01623280495511857
+  },
+  "('matvec', 'squirrel-f', 'GPR-GNN', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.31857426166534425,
+   "std": 0.024163765461300498
+  },
+  "('matvec', 'squirrel-f', 'GPR-GNN', 'rational', 0.05)": {
+   "n": 10,
+   "mean": 0.3534401386976242,
+   "std": 0.03010866334529869
+  },
+  "('matvec', 'tolokers', 'BernNet', 'native', 0.05)": {
+   "n": 80,
+   "mean": 0.7587349803364161,
+   "std": 0.037304325294565115
+  },
+  "('matvec', 'tolokers', 'ChebNet', 'native', 0.05)": {
+   "n": 10,
+   "mean": 0.787738728516467,
+   "std": 0.007746439002017333
+  },
+  "('matvec', 'tolokers', 'GPR-GNN', 'native', 0.05)": {
+   "n": 80,
+   "mean": 0.7755211637710158,
+   "std": 0.0119282119262963
+  },
+  "('matvec', 'tolokers', 'GPR-GNN', 'rational', 0.05)": {
+   "n": 80,
+   "mean": 0.7750732131285771,
+   "std": 0.019396563322868987
+  },
+  "('mcreal',)": {
+   "n": 81,
+   "mean": 0.6031489353856923,
+   "std": 0.1251020822731796
+  },
+  "('real', 'minesweeper', 'BernNet', 'native', 13)": {
+   "n": 10,
+   "mean": 0.8997721999999999,
+   "std": 0.005292531621067552
+  },
+  "('real', 'minesweeper', 'BernNet', 'native', 21)": {
+   "n": 10,
+   "mean": 0.9000135,
+   "std": 0.005132856792274653
+  },
+  "('real', 'minesweeper', 'BernNet', 'rational', 13)": {
+   "n": 10,
+   "mean": 0.901063,
+   "std": 0.0037826541475530044
+  },
+  "('real', 'minesweeper', 'BernNet', 'rational', 21)": {
+   "n": 10,
+   "mean": 0.900324,
+   "std": 0.004995659716193643
+  },
+  "('real', 'minesweeper', 'GPR-GNN', 'native', 13)": {
+   "n": 10,
+   "mean": 0.8982512,
+   "std": 0.005016944942891021
+  },
+  "('real', 'minesweeper', 'GPR-GNN', 'native', 21)": {
+   "n": 10,
+   "mean": 0.8980867,
+   "std": 0.005169509939056105
+  },
+  "('real', 'minesweeper', 'GPR-GNN', 'rational', 13)": {
+   "n": 10,
+   "mean": 0.901063,
+   "std": 0.0037826541475530044
+  },
+  "('real', 'minesweeper', 'GPR-GNN', 'rational', 21)": {
+   "n": 10,
+   "mean": 0.900324,
+   "std": 0.004995659716193643
+  },
+  "('real', 'tolokers', 'BernNet', 'native', 13)": {
+   "n": 10,
+   "mean": 0.7777759476613824,
+   "std": 0.010210991952947788
+  },
+  "('real', 'tolokers', 'BernNet', 'native', 21)": {
+   "n": 10,
+   "mean": 0.7802689728844532,
+   "std": 0.00845616209980374
+  },
+  "('real', 'tolokers', 'BernNet', 'rational', 13)": {
+   "n": 10,
+   "mean": 0.7875785933318692,
+   "std": 0.010756513288038679
+  },
+  "('real', 'tolokers', 'BernNet', 'rational', 21)": {
+   "n": 10,
+   "mean": 0.7871834915367285,
+   "std": 0.009927030010073718
+  },
+  "('real', 'tolokers', 'GPR-GNN', 'native', 13)": {
+   "n": 10,
+   "mean": 0.7806781055719588,
+   "std": 0.010894934329148554
+  },
+  "('real', 'tolokers', 'GPR-GNN', 'native', 21)": {
+   "n": 10,
+   "mean": 0.7791660905189126,
+   "std": 0.01026066945784647
+  },
+  "('real', 'tolokers', 'GPR-GNN', 'rational', 13)": {
+   "n": 10,
+   "mean": 0.7875785933318692,
+   "std": 0.010756513288038679
+  },
+  "('real', 'tolokers', 'GPR-GNN', 'rational', 21)": {
+   "n": 10,
+   "mean": 0.7871834915367285,
+   "std": 0.009927030010073718
+  },
+  "('real2',)": {
+   "n": 80,
+   "mean": 0.8335195379293656,
+   "std": 0.0546171820864606
+  },
+  "('scaletime', 10000)": {
+   "rational": 0.018642902374267578,
+   "gpr": 0.02230072021484375,
+   "n": 10000
+  },
+  "('scaletime', 30000)": {
+   "rational": 0.06260967254638672,
+   "gpr": 0.06616067886352539,
+   "n": 30000
+  },
+  "('scaletime', 100000)": {
+   "rational": 0.1877439022064209,
+   "gpr": 0.22305941581726074,
+   "n": 100000
+  },
+  "('scaletime', 300000)": {
+   "rational": 0.59722900390625,
+   "gpr": 0.6006646156311035,
+   "n": 300000
+  },
+  "('scaletime', 1000000)": {
+   "rational": 2.0315098762512207,
+   "gpr": 2.037524700164795,
+   "n": 1000000
+  },
+  "('sharp', 'cycle', 'boxcar', 0.06, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.990470516204866,
+   "std": 0.0006548936759514165
+  },
+  "('sharp', 'cycle', 'boxcar', 0.06, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9886917015808283,
+   "std": 0.0008819460405221649
+  },
+  "('sharp', 'cycle', 'boxcar', 0.06, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9969554864404719,
+   "std": 0.000687953214176469
+  },
+  "('sharp', 'cycle', 'boxcar', 0.12, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9880721369405772,
+   "std": 0.0012509182149389975
+  },
+  "('sharp', 'cycle', 'boxcar', 0.12, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9832867429666828,
+   "std": 0.0017385060750212547
+  },
+  "('sharp', 'cycle', 'boxcar', 0.12, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9961790628996546,
+   "std": 0.0006099578366834023
+  },
+  "('sharp', 'cycle', 'boxcar', 0.25, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9922596082065658,
+   "std": 0.00040187574277989624
+  },
+  "('sharp', 'cycle', 'boxcar', 0.25, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9878459925048262,
+   "std": 0.0005574594257218518
+  },
+  "('sharp', 'cycle', 'boxcar', 0.25, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9936284433403152,
+   "std": 0.00036555343241790787
+  },
+  "('sharp', 'cycle', 'boxcar', 0.5, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9877740260547526,
+   "std": 0.00045973559547375664
+  },
+  "('sharp', 'cycle', 'boxcar', 0.5, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9835056118840994,
+   "std": 0.0006462078820699145
+  },
+  "('sharp', 'cycle', 'boxcar', 0.5, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9946290608636212,
+   "std": 0.00017387152720707571
+  },
+  "('sharp', 'cycle', 'comb', 0.06, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.8664538169668712,
+   "std": 0.0037468484963313377
+  },
+  "('sharp', 'cycle', 'comb', 0.06, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.862012808754713,
+   "std": 0.0029484223925015014
+  },
+  "('sharp', 'cycle', 'comb', 0.06, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9987926770388913,
+   "std": 0.00017382319898035306
+  },
+  "('sharp', 'cycle', 'comb', 0.12, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9840082112511223,
+   "std": 0.0010737412250228294
+  },
+  "('sharp', 'cycle', 'comb', 0.12, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9812431500203991,
+   "std": 0.001367503187442243
+  },
+  "('sharp', 'cycle', 'comb', 0.12, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.998946342208874,
+   "std": 0.0001019871490099598
+  },
+  "('sharp', 'cycle', 'comb', 0.25, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9996984087671766,
+   "std": 5.6523316586508955e-05
+  },
+  "('sharp', 'cycle', 'comb', 0.25, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9971331012430621,
+   "std": 0.00026466843069456066
+  },
+  "('sharp', 'cycle', 'comb', 0.25, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9996089978656139,
+   "std": 0.00017089074773650407
+  },
+  "('sharp', 'cycle', 'comb', 0.5, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9996567678890367,
+   "std": 0.00017338305643130062
+  },
+  "('sharp', 'cycle', 'comb', 0.5, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9993032965321232,
+   "std": 0.00019409988648221225
+  },
+  "('sharp', 'cycle', 'comb', 0.5, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.999505205697084,
+   "std": 0.00019325203558347747
+  },
+  "('sharp', 'cycle', 'gauss', 0.06, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.8810128843885346,
+   "std": 0.008011059183818997
+  },
+  "('sharp', 'cycle', 'gauss', 0.06, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.8207691670746099,
+   "std": 0.009553089270560387
+  },
+  "('sharp', 'cycle', 'gauss', 0.06, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9991181086289493,
+   "std": 0.0003196610565729903
+  },
+  "('sharp', 'cycle', 'gauss', 0.12, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9752235902281159,
+   "std": 0.002682983114490164
+  },
+  "('sharp', 'cycle', 'gauss', 0.12, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9331569065502465,
+   "std": 0.005826461342487211
+  },
+  "('sharp', 'cycle', 'gauss', 0.12, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9995169890209263,
+   "std": 0.00019650722180758357
+  },
+  "('sharp', 'cycle', 'gauss', 0.25, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9991390372705391,
+   "std": 0.00018699525730540034
+  },
+  "('sharp', 'cycle', 'gauss', 0.25, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9931872543620528,
+   "std": 0.0011780675046312924
+  },
+  "('sharp', 'cycle', 'gauss', 0.25, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9994424119060905,
+   "std": 0.0001523917507393357
+  },
+  "('sharp', 'cycle', 'gauss', 0.5, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9996793816012509,
+   "std": 0.0001272848854291331
+  },
+  "('sharp', 'cycle', 'gauss', 0.5, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9993597598489318,
+   "std": 0.0001882965092464246
+  },
+  "('sharp', 'cycle', 'gauss', 0.5, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9995522217866124,
+   "std": 0.00013795952418058007
+  },
+  "('sharp', 'minesweeper', 'boxcar', 0.06, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9888198352464481,
+   "std": 0.0009223820218320684
+  },
+  "('sharp', 'minesweeper', 'boxcar', 0.06, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9876135109039609,
+   "std": 0.001196402559534707
+  },
+  "('sharp', 'minesweeper', 'boxcar', 0.06, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9966633273472848,
+   "std": 0.0006122456262568509
+  },
+  "('sharp', 'minesweeper', 'boxcar', 0.12, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.987183987740125,
+   "std": 0.0012768390538686822
+  },
+  "('sharp', 'minesweeper', 'boxcar', 0.12, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9835560679447111,
+   "std": 0.0020152877382397585
+  },
+  "('sharp', 'minesweeper', 'boxcar', 0.12, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.995329651914758,
+   "std": 0.0006891244237075286
+  },
+  "('sharp', 'minesweeper', 'boxcar', 0.25, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9866589420877313,
+   "std": 0.0008255464856756762
+  },
+  "('sharp', 'minesweeper', 'boxcar', 0.25, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.98218550273285,
+   "std": 0.0005371887010729425
+  },
+  "('sharp', 'minesweeper', 'boxcar', 0.25, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9895733399825923,
+   "std": 0.0016731262736480637
+  },
+  "('sharp', 'minesweeper', 'boxcar', 0.5, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9626894443296281,
+   "std": 0.005339361090216517
+  },
+  "('sharp', 'minesweeper', 'boxcar', 0.5, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9475759862801929,
+   "std": 0.00468478233605486
+  },
+  "('sharp', 'minesweeper', 'boxcar', 0.5, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9489564636534606,
+   "std": 0.006835473835215786
+  },
+  "('sharp', 'minesweeper', 'comb', 0.06, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.8672192498454978,
+   "std": 0.0036209862713521375
+  },
+  "('sharp', 'minesweeper', 'comb', 0.06, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.865284275412057,
+   "std": 0.0034514786605161904
+  },
+  "('sharp', 'minesweeper', 'comb', 0.06, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9981529457779139,
+   "std": 0.0008384803070021654
+  },
+  "('sharp', 'minesweeper', 'comb', 0.12, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9858593238396992,
+   "std": 0.0013240095044458914
+  },
+  "('sharp', 'minesweeper', 'comb', 0.12, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9850073062413435,
+   "std": 0.0014700237601713367
+  },
+  "('sharp', 'minesweeper', 'comb', 0.12, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9991606066446279,
+   "std": 0.00018444491371106923
+  },
+  "('sharp', 'minesweeper', 'comb', 0.25, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9997321488862163,
+   "std": 8.681638797738391e-05
+  },
+  "('sharp', 'minesweeper', 'comb', 0.25, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9990794413056108,
+   "std": 0.00011205028761820814
+  },
+  "('sharp', 'minesweeper', 'comb', 0.25, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9997034533108584,
+   "std": 7.316703887315127e-05
+  },
+  "('sharp', 'minesweeper', 'comb', 0.5, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9998087877250125,
+   "std": 7.445170700267984e-05
+  },
+  "('sharp', 'minesweeper', 'comb', 0.5, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9996929203103229,
+   "std": 7.574937801250163e-05
+  },
+  "('sharp', 'minesweeper', 'comb', 0.5, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9997741870899748,
+   "std": 0.00010172576804212174
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'arma', 'std')": {
+   "n": 5,
+   "mean": 0.7076235489651517,
+   "std": 0.015390311528124423
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'armaT2', 'std')": {
+   "n": 5,
+   "mean": 0.6632621622224274,
+   "std": 0.00709213459149028
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'armaTn', 'std')": {
+   "n": 10,
+   "mean": 0.6904505578698934,
+   "std": 0.01257900913904251
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'bernnet', 'negctl')": {
+   "n": 5,
+   "mean": 0.5007165592624097,
+   "std": 0.007413836074563106
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'bernnet', 'std')": {
+   "n": 45,
+   "mean": 0.8504162140722475,
+   "std": 0.03954094736011125
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'cayley', 'std')": {
+   "n": 5,
+   "mean": 0.8640838289847814,
+   "std": 0.005432026729181966
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'ergnn', 'std')": {
+   "n": 5,
+   "mean": 0.9599574492777357,
+   "std": 0.004821118525903246
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'gpr', 'B13')": {
+   "n": 5,
+   "mean": 0.8329625133200539,
+   "std": 0.004968753920961368
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'gpr', 'B17')": {
+   "n": 5,
+   "mean": 0.8329625133200539,
+   "std": 0.004968753920961368
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'gpr', 'B25')": {
+   "n": 5,
+   "mean": 0.8329625133200539,
+   "std": 0.004968753920961368
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'gpr', 'B5')": {
+   "n": 5,
+   "mean": 0.8329625133200539,
+   "std": 0.004968753920961368
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'gpr', 'B9')": {
+   "n": 5,
+   "mean": 0.8329625133200539,
+   "std": 0.004968753920961368
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'gpr', 'negctl')": {
+   "n": 5,
+   "mean": 0.5042013087307797,
+   "std": 0.006104912517785443
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'gpr', 'noise0.1')": {
+   "n": 5,
+   "mean": 0.7672439140587665,
+   "std": 0.007202043456458118
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'gpr', 'noise0.2')": {
+   "n": 5,
+   "mean": 0.6973829642295296,
+   "std": 0.004809481581366698
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'gpr', 'std')": {
+   "n": 29,
+   "mean": 0.8302613130658978,
+   "std": 0.006513494361784379
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'P1')": {
+   "n": 5,
+   "mean": 0.9937403132055163,
+   "std": 0.0008383016264153731
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'P2')": {
+   "n": 5,
+   "mean": 0.9983884050288554,
+   "std": 0.0005459246087618333
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'P3')": {
+   "n": 5,
+   "mean": 0.998706163241482,
+   "std": 0.00020654165038021263
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'P5')": {
+   "n": 5,
+   "mean": 0.9993567348292336,
+   "std": 0.00023196129855601345
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'P8')": {
+   "n": 5,
+   "mean": 0.9992751790259475,
+   "std": 0.00014804869851999477
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'eps0.01')": {
+   "n": 5,
+   "mean": 0.9986240100183232,
+   "std": 0.00035305435610675313
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'eps0.05')": {
+   "n": 5,
+   "mean": 0.998706163241482,
+   "std": 0.00020654165038021263
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'eps0.1')": {
+   "n": 5,
+   "mean": 0.9986976667646912,
+   "std": 0.00028575845683879216
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'eps0.2')": {
+   "n": 5,
+   "mean": 0.9721292405609538,
+   "std": 0.0031759754070129114
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'init-aaa')": {
+   "n": 5,
+   "mean": 0.9992372288527223,
+   "std": 0.0001827174234555235
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'init-rand')": {
+   "n": 5,
+   "mean": 0.998706163241482,
+   "std": 0.00020654165038021263
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'negctl')": {
+   "n": 5,
+   "mean": 0.501511058387804,
+   "std": 0.005898903451796992
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'noise0.1')": {
+   "n": 5,
+   "mean": 0.89911617993003,
+   "std": 0.0015768200074525404
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'noise0.2')": {
+   "n": 5,
+   "mean": 0.7991560436405807,
+   "std": 0.004866878501239788
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.06, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.998706163241482,
+   "std": 0.00020654165038021263
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.12, 'arma', 'std')": {
+   "n": 5,
+   "mean": 0.8211743817997424,
+   "std": 0.0059668894473033675
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.12, 'armaT2', 'std')": {
+   "n": 5,
+   "mean": 0.7350506757064093,
+   "std": 0.009618725651329778
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.12, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.975018702180526,
+   "std": 0.0014399311868817206
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.12, 'cayley', 'std')": {
+   "n": 5,
+   "mean": 0.9653540629826335,
+   "std": 0.0026377837565865576
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.12, 'ergnn', 'std')": {
+   "n": 5,
+   "mean": 0.9944085939225321,
+   "std": 0.0007327713915080477
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.12, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9394899966648789,
+   "std": 0.0042010448606047005
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.12, 'rational', 'eps0.01')": {
+   "n": 5,
+   "mean": 0.9985412895569791,
+   "std": 0.0002644809140970434
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.12, 'rational', 'eps0.05')": {
+   "n": 5,
+   "mean": 0.9984212631180809,
+   "std": 0.00026252615872097225
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.12, 'rational', 'eps0.1')": {
+   "n": 5,
+   "mean": 0.9984227577253305,
+   "std": 0.0002329894054577587
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.12, 'rational', 'eps0.2')": {
+   "n": 5,
+   "mean": 0.9991931330816645,
+   "std": 0.0003674852693365982
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.12, 'rational', 'init-aaa')": {
+   "n": 5,
+   "mean": 0.9995256451040102,
+   "std": 3.9596070466198386e-05
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.12, 'rational', 'init-rand')": {
+   "n": 5,
+   "mean": 0.9984212631180809,
+   "std": 0.00026252615872097225
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.12, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9984212631180809,
+   "std": 0.00026252615872097225
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.25, 'arma', 'std')": {
+   "n": 5,
+   "mean": 0.883271813493532,
+   "std": 0.003296239676162672
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.25, 'armaT2', 'std')": {
+   "n": 5,
+   "mean": 0.8873327012642636,
+   "std": 0.002913966842525134
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.25, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9991970583073275,
+   "std": 0.00022136978796612463
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.25, 'cayley', 'std')": {
+   "n": 5,
+   "mean": 0.9994003316832674,
+   "std": 0.0001433164795226554
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.25, 'ergnn', 'std')": {
+   "n": 5,
+   "mean": 0.9993188132394307,
+   "std": 0.00024191226040955584
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.25, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9974424330846968,
+   "std": 0.0004433692868408859
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.25, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9997434622919898,
+   "std": 1.4409812675309076e-05
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.5, 'arma', 'std')": {
+   "n": 5,
+   "mean": 0.9798557873703837,
+   "std": 0.0013120613771135771
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.5, 'armaT2', 'std')": {
+   "n": 5,
+   "mean": 0.980694976123106,
+   "std": 0.0013166175446186002
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.5, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9998300363616435,
+   "std": 6.724429731168227e-05
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.5, 'cayley', 'std')": {
+   "n": 5,
+   "mean": 0.9998281350944618,
+   "std": 6.879793354826616e-05
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.5, 'ergnn', 'std')": {
+   "n": 5,
+   "mean": 0.9998610368730686,
+   "std": 4.438314147021155e-05
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.5, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9996324137128276,
+   "std": 0.00012296489403649003
+  },
+  "('sharp', 'minesweeper', 'gauss', 0.5, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9998056825774808,
+   "std": 7.785504278070063e-05
+  },
+  "('sharp', 'minesweeper', 'polyrand', 0.06, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9965260313317501,
+   "std": 0.0010004899880157927
+  },
+  "('sharp', 'minesweeper', 'polyrand', 0.06, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.926744453275162,
+   "std": 0.004278867332226046
+  },
+  "('sharp', 'minesweeper', 'polyrand', 0.06, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9952170317577844,
+   "std": 0.0008170445385210874
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.03, 'arma', 'std')": {
+   "n": 5,
+   "mean": 0.9713771035802197,
+   "std": 0.0033316856432496224
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.03, 'armaT2', 'std')": {
+   "n": 5,
+   "mean": 0.9487052962562448,
+   "std": 0.0036163318758578285
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.03, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9882145337158695,
+   "std": 0.0013603446371785934
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.03, 'cayley', 'std')": {
+   "n": 5,
+   "mean": 0.9896401558910586,
+   "std": 0.001153084548347091
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.03, 'ergnn', 'std')": {
+   "n": 5,
+   "mean": 0.9882862036826736,
+   "std": 0.0012044824589925954
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.03, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9832014758019646,
+   "std": 0.0023226500800108576
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.03, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9979823686844389,
+   "std": 0.00020199369372132382
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.06, 'arma', 'std')": {
+   "n": 5,
+   "mean": 0.9766266941641405,
+   "std": 0.002279464625455711
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.06, 'armaT2', 'std')": {
+   "n": 6,
+   "mean": 0.9545949381989497,
+   "std": 0.0020863111963288603
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.06, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9918063421742535,
+   "std": 0.0007542880443664753
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.06, 'cayley', 'std')": {
+   "n": 5,
+   "mean": 0.993038516304846,
+   "std": 0.0007778545987503517
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.06, 'ergnn', 'std')": {
+   "n": 5,
+   "mean": 0.9915434230132846,
+   "std": 0.0005053647992597275
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.06, 'gpr', 'std')": {
+   "n": 6,
+   "mean": 0.9872981438845193,
+   "std": 0.0013182498241056423
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.06, 'rational', 'std')": {
+   "n": 6,
+   "mean": 0.9967842208251637,
+   "std": 0.00030696150645455117
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.12, 'arma', 'std')": {
+   "n": 5,
+   "mean": 0.9834165689399704,
+   "std": 0.000715184532439468
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.12, 'armaT2', 'std')": {
+   "n": 5,
+   "mean": 0.963572007604499,
+   "std": 0.0017595062337519888
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.12, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9925979851697857,
+   "std": 0.0006851194874495597
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.12, 'cayley', 'std')": {
+   "n": 5,
+   "mean": 0.9926189645182815,
+   "std": 0.0005758249407353912
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.12, 'ergnn', 'std')": {
+   "n": 5,
+   "mean": 0.9922959216470311,
+   "std": 0.0006375549637359637
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.12, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9903201121722545,
+   "std": 0.0006098776860224473
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.12, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9928446849738775,
+   "std": 0.0006669646473057233
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.25, 'arma', 'std')": {
+   "n": 5,
+   "mean": 0.9785177651625082,
+   "std": 0.000674791032978172
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.25, 'armaT2', 'std')": {
+   "n": 5,
+   "mean": 0.9671709098321642,
+   "std": 0.0015213149138096234
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.25, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9804712865698896,
+   "std": 0.0006497068374572285
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.25, 'cayley', 'std')": {
+   "n": 5,
+   "mean": 0.9802702231451382,
+   "std": 0.0008966945479930806
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.25, 'ergnn', 'std')": {
+   "n": 5,
+   "mean": 0.9799409361336615,
+   "std": 0.0006719068486897926
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.25, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9793585587593014,
+   "std": 0.0007739141935920314
+  },
+  "('sharp', 'minesweeper', 'twoband', 0.25, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9933658783381218,
+   "std": 0.0007613519962063674
+  },
+  "('sharp', 'tolokers', 'boxcar', 0.06, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9913814410184075,
+   "std": 0.000656498867289471
+  },
+  "('sharp', 'tolokers', 'boxcar', 0.06, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9905370928009859,
+   "std": 0.0008440415945551756
+  },
+  "('sharp', 'tolokers', 'boxcar', 0.06, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9978718426930134,
+   "std": 0.0002655535509283988
+  },
+  "('sharp', 'tolokers', 'boxcar', 0.12, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9856115394203269,
+   "std": 0.0009316755476174723
+  },
+  "('sharp', 'tolokers', 'boxcar', 0.12, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9827916952641191,
+   "std": 0.0010677180723088972
+  },
+  "('sharp', 'tolokers', 'boxcar', 0.12, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9960309120050115,
+   "std": 0.0005912737790802944
+  },
+  "('sharp', 'tolokers', 'boxcar', 0.25, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9580853318553378,
+   "std": 0.002174250405526948
+  },
+  "('sharp', 'tolokers', 'boxcar', 0.25, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9546142126983949,
+   "std": 0.002218704937737632
+  },
+  "('sharp', 'tolokers', 'boxcar', 0.25, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.982120304483872,
+   "std": 0.0012214746559886492
+  },
+  "('sharp', 'tolokers', 'boxcar', 0.5, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.8092482076610376,
+   "std": 0.03274649782695148
+  },
+  "('sharp', 'tolokers', 'boxcar', 0.5, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.7543140172817807,
+   "std": 0.03463261342685657
+  },
+  "('sharp', 'tolokers', 'boxcar', 0.5, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.7829112942620953,
+   "std": 0.03373116826035312
+  },
+  "('sharp', 'tolokers', 'comb', 0.06, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9281227652326056,
+   "std": 0.004110619392399365
+  },
+  "('sharp', 'tolokers', 'comb', 0.06, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9161350528375192,
+   "std": 0.004400134245770292
+  },
+  "('sharp', 'tolokers', 'comb', 0.06, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9972070238076689,
+   "std": 0.0009110073514233061
+  },
+  "('sharp', 'tolokers', 'comb', 0.12, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9932317452076189,
+   "std": 0.0006411319271681439
+  },
+  "('sharp', 'tolokers', 'comb', 0.12, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9908589687970084,
+   "std": 0.0009486793630550465
+  },
+  "('sharp', 'tolokers', 'comb', 0.12, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9990783802847499,
+   "std": 0.0005288063464347114
+  },
+  "('sharp', 'tolokers', 'comb', 0.25, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.999780541175423,
+   "std": 8.13330713078507e-05
+  },
+  "('sharp', 'tolokers', 'comb', 0.25, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9994003011422639,
+   "std": 0.0001753777690413492
+  },
+  "('sharp', 'tolokers', 'comb', 0.25, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9997752631444623,
+   "std": 0.00015281831380458392
+  },
+  "('sharp', 'tolokers', 'comb', 0.5, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.999863767901006,
+   "std": 4.8695618290691615e-05
+  },
+  "('sharp', 'tolokers', 'comb', 0.5, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9998051244532,
+   "std": 4.657420514825517e-05
+  },
+  "('sharp', 'tolokers', 'comb', 0.5, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9998510774702183,
+   "std": 8.340923326187867e-05
+  },
+  "('sharp', 'tolokers', 'gauss', 0.06, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.8856902194314615,
+   "std": 0.00553327258290161
+  },
+  "('sharp', 'tolokers', 'gauss', 0.06, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.8486503359898595,
+   "std": 0.0012835054131200261
+  },
+  "('sharp', 'tolokers', 'gauss', 0.06, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9955771468048139,
+   "std": 0.0008448300270055182
+  },
+  "('sharp', 'tolokers', 'gauss', 0.12, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9837079190585178,
+   "std": 0.0011808631655467739
+  },
+  "('sharp', 'tolokers', 'gauss', 0.12, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9710795196160623,
+   "std": 0.002188114358662104
+  },
+  "('sharp', 'tolokers', 'gauss', 0.12, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9986575985594239,
+   "std": 0.00013129106939307748
+  },
+  "('sharp', 'tolokers', 'gauss', 0.25, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9995107215698995,
+   "std": 0.0001280982907440123
+  },
+  "('sharp', 'tolokers', 'gauss', 0.25, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9985114120495103,
+   "std": 0.0002296303495355094
+  },
+  "('sharp', 'tolokers', 'gauss', 0.25, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9997520890541891,
+   "std": 0.00010076800337459774
+  },
+  "('sharp', 'tolokers', 'gauss', 0.5, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9998181040412222,
+   "std": 4.436467318503917e-05
+  },
+  "('sharp', 'tolokers', 'gauss', 0.5, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9997324893948516,
+   "std": 8.955091173699351e-05
+  },
+  "('sharp', 'tolokers', 'gauss', 0.5, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9998520185410416,
+   "std": 5.489125094901683e-05
+  },
+  "('sharp', 'tolokers', 'twoband', 0.03, 'arma', 'std')": {
+   "n": 5,
+   "mean": 0.975962884118602,
+   "std": 0.0014471544352343787
+  },
+  "('sharp', 'tolokers', 'twoband', 0.03, 'armaT2', 'std')": {
+   "n": 5,
+   "mean": 0.9791410005192833,
+   "std": 0.0012283393726116069
+  },
+  "('sharp', 'tolokers', 'twoband', 0.03, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9926342882399283,
+   "std": 0.0002174525503698277
+  },
+  "('sharp', 'tolokers', 'twoband', 0.03, 'cayley', 'std')": {
+   "n": 5,
+   "mean": 0.9927049333929403,
+   "std": 0.0004977708073172502
+  },
+  "('sharp', 'tolokers', 'twoband', 0.03, 'ergnn', 'std')": {
+   "n": 5,
+   "mean": 0.9922617323050307,
+   "std": 0.00032896012736311994
+  },
+  "('sharp', 'tolokers', 'twoband', 0.03, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9901863960295018,
+   "std": 0.0002420226242098698
+  },
+  "('sharp', 'tolokers', 'twoband', 0.03, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.998229624710737,
+   "std": 0.0002463155464592448
+  },
+  "('sharp', 'tolokers', 'twoband', 0.06, 'arma', 'std')": {
+   "n": 5,
+   "mean": 0.9778677962583731,
+   "std": 0.0024297729581518224
+  },
+  "('sharp', 'tolokers', 'twoband', 0.06, 'armaT2', 'std')": {
+   "n": 5,
+   "mean": 0.980793702930514,
+   "std": 0.0019879507771665573
+  },
+  "('sharp', 'tolokers', 'twoband', 0.06, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.993429310077374,
+   "std": 0.0005399534374952269
+  },
+  "('sharp', 'tolokers', 'twoband', 0.06, 'cayley', 'std')": {
+   "n": 5,
+   "mean": 0.9935729924477116,
+   "std": 0.0003289764504275789
+  },
+  "('sharp', 'tolokers', 'twoband', 0.06, 'ergnn', 'std')": {
+   "n": 5,
+   "mean": 0.9933830682535497,
+   "std": 0.0005736503887583087
+  },
+  "('sharp', 'tolokers', 'twoband', 0.06, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.991284330678613,
+   "std": 0.0006683603975933556
+  },
+  "('sharp', 'tolokers', 'twoband', 0.06, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9969600600522991,
+   "std": 0.00044511259848208144
+  },
+  "('sharp', 'tolokers', 'twoband', 0.12, 'arma', 'std')": {
+   "n": 5,
+   "mean": 0.9754890193292802,
+   "std": 0.0021052959067409415
+  },
+  "('sharp', 'tolokers', 'twoband', 0.12, 'armaT2', 'std')": {
+   "n": 5,
+   "mean": 0.9786028250822699,
+   "std": 0.0016042202594458248
+  },
+  "('sharp', 'tolokers', 'twoband', 0.12, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9885403496756178,
+   "std": 0.0007738436929588859
+  },
+  "('sharp', 'tolokers', 'twoband', 0.12, 'cayley', 'std')": {
+   "n": 5,
+   "mean": 0.9878816699647816,
+   "std": 0.0009344086892940476
+  },
+  "('sharp', 'tolokers', 'twoband', 0.12, 'ergnn', 'std')": {
+   "n": 5,
+   "mean": 0.9886680499936148,
+   "std": 0.0006388764535188539
+  },
+  "('sharp', 'tolokers', 'twoband', 0.12, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9864533223772941,
+   "std": 0.0008787388494054278
+  },
+  "('sharp', 'tolokers', 'twoband', 0.12, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9947159516340539,
+   "std": 0.0009549525801090121
+  },
+  "('sharp', 'tolokers', 'twoband', 0.25, 'arma', 'std')": {
+   "n": 5,
+   "mean": 0.941152454650485,
+   "std": 0.003038760271664153
+  },
+  "('sharp', 'tolokers', 'twoband', 0.25, 'armaT2', 'std')": {
+   "n": 5,
+   "mean": 0.9418946214677618,
+   "std": 0.0026114868108786885
+  },
+  "('sharp', 'tolokers', 'twoband', 0.25, 'bernnet', 'std')": {
+   "n": 5,
+   "mean": 0.9551601801720041,
+   "std": 0.0027696291337811706
+  },
+  "('sharp', 'tolokers', 'twoband', 0.25, 'cayley', 'std')": {
+   "n": 5,
+   "mean": 0.9543239329269728,
+   "std": 0.0030931596578075344
+  },
+  "('sharp', 'tolokers', 'twoband', 0.25, 'ergnn', 'std')": {
+   "n": 5,
+   "mean": 0.9585420797800044,
+   "std": 0.005182200875093876
+  },
+  "('sharp', 'tolokers', 'twoband', 0.25, 'gpr', 'std')": {
+   "n": 5,
+   "mean": 0.9490507557263408,
+   "std": 0.0030967907431101913
+  },
+  "('sharp', 'tolokers', 'twoband', 0.25, 'rational', 'std')": {
+   "n": 5,
+   "mean": 0.9843777985613034,
+   "std": 0.000966861752061597
+  }
+ },
+ "errors": [
+  {
+   "file": "manifest_p2_u40.json",
+   "cfg": {
+    "kind": "matvec",
+    "dataset": "amazon-ratings",
+    "host": "GPR-GNN",
+    "resp": "native",
+    "split": 0
+   },
+   "err": "rch/serialization.py\", line 2039, in load_tensor\n    zip_file.get_storage_from_record(name, numel, torch.UntypedStorage)\nRuntimeError: PytorchStreamReader failed reading file data/1: file read failed\n"
+  },
+  {
+   "file": "manifest_p2_u48.json",
+   "cfg": {
+    "kind": "matvec",
+    "dataset": "amazon-ratings",
+    "host": "GPR-GNN",
+    "resp": "native",
+    "split": 8
+   },
+   "err": "ckler error: \n\nUnsupported operand 80\n\nCheck the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.\n"
+  }
+ ],
+ "n_units": 2457,
+ "n_errors": 2,
+ "n_exact_duplicates_skipped": 2,
+ "duplicate_files": [
+  "u0.json",
+  "u180.json"
+ ],
+ "n_foreign_schema_skipped": 454,
+ "median_unit_seconds": 49.9
+}

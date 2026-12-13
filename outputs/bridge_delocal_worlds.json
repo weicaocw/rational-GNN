@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "script": "scripts/n2_checks/bridge_delocal_worlds.py",
+  "purpose": "delocalization audit 2/4: PR-blindness two-world counterexample + S4 generator",
+  "reconstructs": "internal note §8.2 audit_deloc_worlds.py (lost scratchpad)",
+  "source_docs": [
+   "internal note §3(d1)/(d5)",
+   "internal note §7.3 item 20"
+  ],
+  "faithful_reconstruction_note": "reproduces the MECHANISM (same spectrum/PR/mu-bar, pairing-only difference, >=2 orders error gap); exact magnitudes differ from the lost original (doc: 1e-4 vs 1.15e-2).",
+  "S4_generator": "build_world(n, sick=True) is the sweep S4 delocalized-heterogeneous control",
+  "lam0": 0.75,
+  "delta": 0.06,
+  "K": 12,
+  "numpy_version": "1.26.4"
+ },
+ "results": {
+  "n512": {
+   "same_spectrum": true,
+   "same_mubar": true,
+   "PR_healthy": {
+    "min": 256.0,
+    "max": 256.0,
+    "all_equal_n_over_2": true
+   },
+   "PR_sick": {
+    "min": 256.0,
+    "max": 256.0,
+    "all_equal_n_over_2": true
+   },
+   "healthy": {
+    "Ebar": 0.34842116122160627,
+    "rho_bar": 0.9373380897056235,
+    "auc_pred": 0.961262489384902,
+    "auc_obs": 0.9597494608561198,
+    "obs_se": 0.00022742709069794133,
+    "error": 0.001513028528782212
+   },
+   "sick": {
+    "Ebar": 0.3484211612216124,
+    "rho_bar": 0.9373380897056213,
+    "auc_pred": 0.9612624893849006,
+    "auc_obs": 0.8464141337076823,
+    "obs_se": 0.00027679154360395436,
+    "error": 0.1148483556772183
+   },
+   "error_ratio_sick_over_healthy": 75.90627241487378,
+   "two_orders_of_magnitude": true,
+   "sick_breaks_0p004_tol": true,
+   "healthy_within_0p004_tol": true,
+   "node_verdict_PASS": true
+  },
+  "n1024": {
+   "same_spectrum": true,
+   "same_mubar": true,
+   "PR_healthy": {
+    "min": 512.0000000000001,
+    "max": 512.0000000000001,
+    "all_equal_n_over_2": true
+   },
+   "PR_sick": {
+    "min": 512.0000000000001,
+    "max": 512.0000000000001,
+    "all_equal_n_over_2": true
+   },
+   "healthy": {
+    "Ebar": 0.34794457844735194,
+    "rho_bar": 0.9375151040538464,
+    "auc_pred": 0.9613689137269552,
+    "auc_obs": 0.9606929753621419,
+    "obs_se": 0.00015597526349848492,
+    "error": 0.0006759383648132777
+   },
+   "sick": {
+    "Ebar": 0.3479445784473508,
+    "rho_bar": 0.9375151040538469,
+    "auc_pred": 0.9613689137269554,
+    "auc_obs": 0.8446777725219726,
+    "obs_se": 0.00020021399963727004,
+    "error": 0.1166911412049828
+   },
+   "error_ratio_sick_over_healthy": 172.63577166124864,
+   "two_orders_of_magnitude": true,
+   "sick_breaks_0p004_tol": true,
+   "healthy_within_0p004_tol": true,
+   "node_verdict_PASS": true
+  }
+ },
+ "VERDICT_PR_cannot_certify_A5prime": true
+}

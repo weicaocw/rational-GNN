@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "script": "scripts/b2_threshold_sweep.py",
+  "mode": "canary",
+  "date": "2026-07-10T13:06:40",
+  "r": 0.5,
+  "lam0": 1.0,
+  "c0": 0.10355339059327379,
+  "binary_search": "lo=K+2, hi=2000000, semantics identical to frozen E-C; monotonicity approximately holds (frozen-script caveat kept as-is; known non-monotone dips, e.g. N=512 at K=12, mean N* is the binary-search fixed point, not a certified global minimum)",
+  "lp": "HiGHS exact discrete minimax (reused verbatim from frozen scripts/discrete_sep_check.py)",
+  "total_seconds": 7.6
+ },
+ "canary": {
+  "EC_K4_theta0.9": {
+   "N_star_new": 279,
+   "N_star_frozen": 279,
+   "match": true,
+   "lp_evals": 21
+  },
+  "EB_K12_spot": [
+   {
+    "N": 96,
+    "poly_disc_new": 0.009622884936696163,
+    "poly_disc_frozen": 0.009622884936696163,
+    "rel_diff": 0.0,
+    "frac_of_cont_new": 0.8280797652398025,
+    "frac_of_cont_frozen": 0.8280797652398025
+   },
+   {
+    "N": 262144,
+    "poly_disc_new": 0.011623499398860215,
+    "poly_disc_frozen": 0.011623499398860215,
+    "rel_diff": 0.0,
+    "frac_of_cont_new": 1.0002389841292,
+    "frac_of_cont_frozen": 1.0002389841292
+   }
+  ],
+  "pass": true
+ }
+}

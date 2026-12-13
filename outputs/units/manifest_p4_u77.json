@@ -1,0 +1,21 @@
+{
+ "line": 77,
+ "manifest": "manifest_p4",
+ "cfg": {
+  "kind": "real2",
+  "dataset": "tolokers",
+  "resp": "armaT2",
+  "split": 7
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.7481990299027462,
+  "unstable": false,
+  "spectral_params": 13
+ },
+ "status": "ok",
+ "seconds": 36.5
+}

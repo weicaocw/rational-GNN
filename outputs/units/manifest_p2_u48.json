@@ -1,0 +1,18 @@
+{
+ "line": 48,
+ "manifest": "manifest_p2",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "amazon-ratings",
+  "host": "GPR-GNN",
+  "resp": "native",
+  "split": 8
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "status": "error",
+ "error": "ometric/datasets/heterophilous_graph_dataset.py\", line 93, in __init__\n    self.load(self.processed_paths[0])\n  File \"/scratch/anon/aaa/venv/lib/python3.11/site-packages/torch_geometric/data/in_memory_dataset.py\", line 131, in load\n    out = fs.torch_load(path)\n          ^^^^^^^^^^^^^^^^^^^\n  File \"/scratch/anon/aaa/venv/lib/python3.11/site-packages/torch_geometric/io/fs.py\", line 239, in torch_load\n    raise e\n  File \"/scratch/anon/aaa/venv/lib/python3.11/site-packages/torch_geometric/io/fs.py\", line 220, in torch_load\n    return torch.load(f, map_location, weights_only=True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/scratch/anon/aaa/venv/lib/python3.11/site-packages/torch/serialization.py\", line 1553, in load\n    raise pickle.UnpicklingError(_get_wo_message(str(e))) from None\n_pickle.UnpicklingError: Weights only load failed. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.\nPlease file an issue with the following so that we can make `weights_only=True` compatible with your use case: WeightsUnpickler error: \n\nUnsupported operand 80\n\nCheck the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.\n",
+ "seconds": 37.1
+}

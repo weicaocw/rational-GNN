@@ -1,0 +1,22 @@
+{
+ "line": 137,
+ "manifest": "manifest_p8",
+ "cfg": {
+  "kind": "sharp",
+  "graph": "minesweeper",
+  "target": "twoband",
+  "delta": 0.03,
+  "resp": "ergnn",
+  "seed": 2
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.9890946052565399,
+  "unstable": false
+ },
+ "status": "ok",
+ "seconds": 53.2
+}

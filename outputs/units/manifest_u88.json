@@ -1,0 +1,23 @@
+{
+ "line": 88,
+ "manifest": "manifest",
+ "cfg": {
+  "kind": "real",
+  "dataset": "tolokers",
+  "host": "GPR-GNN",
+  "resp": "native",
+  "split": 4,
+  "budget": 13
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.7954587356200299,
+  "spectral_params": 13,
+  "unstable": false
+ },
+ "status": "ok",
+ "seconds": 48.1
+}

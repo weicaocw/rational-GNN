@@ -1,0 +1,21 @@
+{
+ "line": 28,
+ "manifest": "manifest_p3",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "actor",
+  "host": "ChebNet",
+  "resp": "native",
+  "split": 8
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.3144736886024475,
+  "sec_per_step": 0.05337903665941815
+ },
+ "status": "ok",
+ "seconds": 30.7
+}

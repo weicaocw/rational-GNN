@@ -1,0 +1,178 @@
+{
+ "meta": {
+  "script": "scripts/n2_checks/bridge_audit_gate.py",
+  "purpose": "bridge proposition adversarial numeric gate (falsification-first)",
+  "source_doc": "internal note",
+  "numpy_version": "1.26.4"
+ },
+ "summary": {
+  "all_gates_PASS": true,
+  "gate_pass": {
+   "gate1": true,
+   "gate2": true,
+   "gate3": true,
+   "gate4": true,
+   "gate5": true
+  },
+  "R3_CONTRADICTED": true,
+  "gate3_slope": -0.7150655787284866,
+  "gate3_n8192_magnitude": 9.275870952994814e-05
+ },
+ "results": {
+  "gate1": {
+   "name": "gate1_arcsin_mc",
+   "n_pairs": 2000000,
+   "seed": 20260710,
+   "rows": [
+    {
+     "rho": 0.2,
+     "auc_theory": 0.590334470601733,
+     "auc_empirical": 0.5900503287823697,
+     "deviation": -0.00028414181936331495,
+     "hanley_mcneil_se": 0.0004001392640364681,
+     "deviation_in_SE": -0.7101073173799277,
+     "n_pos": 999116,
+     "n_neg": 1000884,
+     "pass_3se": true
+    },
+    {
+     "rho": 0.5,
+     "auc_theory": 0.7300534561626159,
+     "auc_empirical": 0.7299426873385723,
+     "deviation": -0.00011076882404359445,
+     "hanley_mcneil_se": 0.0003537052625480259,
+     "deviation_in_SE": -0.3131670228642819,
+     "n_pos": 999640,
+     "n_neg": 1000360,
+     "pass_3se": true
+    },
+    {
+     "rho": 0.8,
+     "auc_theory": 0.8827766887550388,
+     "auc_empirical": 0.8825962241734469,
+     "deviation": -0.00018046458159193257,
+     "hanley_mcneil_se": 0.00024383300813549515,
+     "deviation_in_SE": -0.7401154707144921,
+     "n_pos": 1000312,
+     "n_neg": 999688,
+     "pass_3se": true
+    },
+    {
+     "rho": 0.95,
+     "auc_theory": 0.9689154031359563,
+     "auc_empirical": 0.9690017021425783,
+     "deviation": 8.629900662204815e-05,
+     "hanley_mcneil_se": 0.00012525617127615672,
+     "deviation_in_SE": 0.6889800777303153,
+     "n_pos": 999732,
+     "n_neg": 1000268,
+     "pass_3se": true
+    }
+   ],
+   "PASS": true
+  },
+  "gate2": {
+   "name": "gate2_h_curve",
+   "n_grid": 200,
+   "E_range": [
+    0.001,
+    1.0
+   ],
+   "h_min": 0.3183098862269418,
+   "h_max": 0.5,
+   "h_at_E_smallest": 0.3183098862269418,
+   "h_at_E_1": 0.5,
+   "one_over_pi": 0.3183098861837907,
+   "h_limit_0plus_approx_1_over_pi": true,
+   "h_at_1_equals_half": true,
+   "monotone_increasing": true,
+   "monotone_decreasing": false,
+   "h_at_working_point_E0p3963": 0.31963319227039644,
+   "theory_bracket_constants": [
+    0.22507907903927651,
+    0.6366197723675814
+   ],
+   "theory_lower_is_valid_bound": true,
+   "theory_upper_is_valid_bound": true,
+   "R3_interval": [
+    0.45,
+    0.637
+   ],
+   "R3_lower_min_h": 0.3183098862269418,
+   "R3_h_below_lower": true,
+   "R3_fraction_grid_below_lower": 0.99,
+   "sqrt2_over_pi": 0.4501581580785531,
+   "R3_CONTRADICTED": true,
+   "verdict": "The interval [0.450,0.637] is falsified by the h curve: the true range of h is [0.31831, 0.50000], which dips to 0.31831 < 0.450, so the lower endpoint 0.450 does not hold. The correct two-sided theoretical constants are [1/(sqrt2*pi), 2/pi] = [0.22508, 0.63662], consistent with the proposition. Since 0.450 ~ sqrt2/pi = 0.45016 is exactly twice 0.225, the error appears to be a transcription slip writing sqrt2/pi in place of 1/(sqrt2*pi). Corrected interval: [0.225, 0.637], or the tighter empirical range [0.318, 0.500].",
+   "PASS": true
+  },
+  "gate3": {
+   "name": "gate3_median_scaling",
+   "sizes": [
+    512,
+    2048,
+    8192
+   ],
+   "reps": 400,
+   "seed": 13,
+   "poly_degree": 12,
+   "per_n": [
+    {
+     "n": 512,
+     "mean_abs_diff": 0.0006735649041200517,
+     "std_abs_diff": 0.0007297193514691663,
+     "median_abs_diff": 0.00042800680338184183,
+     "Ebar_ls_residual": 0.252665108920687
+    },
+    {
+     "n": 2048,
+     "mean_abs_diff": 0.00028487376637996025,
+     "std_abs_diff": 0.00027539620419703007,
+     "median_abs_diff": 0.00020443363358207955,
+     "Ebar_ls_residual": 0.2526651089206873
+    },
+    {
+     "n": 8192,
+     "mean_abs_diff": 9.275870952994814e-05,
+     "std_abs_diff": 8.120568127308778e-05,
+     "median_abs_diff": 7.261365047600554e-05,
+     "Ebar_ls_residual": 0.25266510892068733
+    }
+   ],
+   "loglog_slope": -0.7150655787284866,
+   "slope_gate": [
+    -0.75,
+    -0.3
+   ],
+   "slope_in_gate": true,
+   "n8192_abs_magnitude": 9.275870952994814e-05,
+   "docs94_claim_n1e4": "<4e-4",
+   "PASS": true
+  },
+  "gate4": {
+   "name": "gate4_class_imbalance",
+   "n": 512,
+   "reps": 20000,
+   "seed": 777,
+   "var_nplus": 5.796336635338577,
+   "sum_offdiag_arcsin": -767.8282621363609,
+   "theoretical_bound_sqrt_var": 2.407558230934109,
+   "empirical_E_abs_delta": 1.8932,
+   "gaussian_approx_pred": 1.9209535416961852,
+   "ratio_emp_over_bound": 0.7863568887658667,
+   "PASS": true
+  },
+  "gate5": {
+   "name": "gate5_frobenius",
+   "n": 200,
+   "p_edge": 0.05,
+   "seed": 999,
+   "num_distinct_eigs": 200,
+   "frobenius_sq_g2": 23.600351132381537,
+   "sum_g4_spectrum": 23.60035113238154,
+   "abs_error": 3.552713678800501e-15,
+   "rel_error": 1.505364754478546e-16,
+   "PASS": true
+  }
+ }
+}

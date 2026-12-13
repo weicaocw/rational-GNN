@@ -1,0 +1,21 @@
+{
+ "line": 251,
+ "manifest": "manifest_p3",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "tolokers",
+  "host": "ChebNet",
+  "resp": "native",
+  "split": 1
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.7777499871214032,
+  "sec_per_step": 0.6297604562436228
+ },
+ "status": "ok",
+ "seconds": 216.0
+}

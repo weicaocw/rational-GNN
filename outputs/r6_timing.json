@@ -1,0 +1,55 @@
+{
+ "what": "R6 wall-clock table: aggregation of seconds / sec_per_step over units_r6 (per manifest group, sharp-cell merged, and per-step for the cov7e5 runs)",
+ "source": "data: outputs/units_r6/",
+ "protocol": "seconds = wall clock for the whole training run (300 steps, 4 cores per job, including the per-step sparse LU refactorization and the shared MLP/optimizer); sec_per_step = median per training step. The 2.03s vs 2.04s head-only banded figure at n=10^6 comes from a different protocol and is not comparable.",
+ "per_manifest_group": {
+  "manifest_r6_ablinit": {
+   "n": 60,
+   "median": 55.75,
+   "mean": 82.24666666666664,
+   "p90": 145.75,
+   "max": 244.9,
+   "sum": 4934.799999999998
+  },
+  "manifest_r6_cov7e5": {
+   "n": 10,
+   "median": 834.9,
+   "mean": 838.6899999999999,
+   "p90": 946.9299999999998,
+   "max": 1204.6,
+   "sum": 8386.9
+  },
+  "manifest_r6_fig4": {
+   "n": 120,
+   "median": 51.6,
+   "mean": 62.357499999999995,
+   "p90": 80.21000000000001,
+   "max": 338.6,
+   "sum": 7482.9
+  }
+ },
+ "sharp_cell_combined": {
+  "n": 180,
+  "median": 54.95,
+  "mean": 68.98722222222223,
+  "p90": 107.27999999999999,
+  "max": 338.6,
+  "sum": 12417.7,
+  "note": "fig4 + ablation-init units merged = the sharp band-pass cell; median ~55s"
+ },
+ "cov7e5_sec_per_step_by_resp": {
+  "gpr": {
+   "n": 5,
+   "median_sec_per_step": 2.1070354056120713,
+   "steps_per_run": 300
+  },
+  "rational": {
+   "n": 5,
+   "median_sec_per_step": 2.693766414129061,
+   "steps_per_run": 300
+  }
+ },
+ "total_units": 190,
+ "total_wall_clock_seconds": 20804.599999999995,
+ "total_wall_clock_hours": 5.779055555555554
+}

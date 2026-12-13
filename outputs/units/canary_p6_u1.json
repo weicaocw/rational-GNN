@@ -1,0 +1,21 @@
+{
+ "line": 1,
+ "manifest": "canary_p6",
+ "cfg": {
+  "kind": "mcreal",
+  "dataset": "minesweeper",
+  "resp": "cayley",
+  "split": 0
+ },
+ "env": {
+  "torch": "2.2.2",
+  "scipy": "1.15.3"
+ },
+ "result": {
+  "acc": 0.8507999777793884,
+  "spectral_params": 12,
+  "sec_per_step": 0.2569517677408516
+ },
+ "status": "ok",
+ "seconds": 89.4
+}

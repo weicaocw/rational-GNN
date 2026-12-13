@@ -1,0 +1,20 @@
+{
+ "line": 0,
+ "manifest": "canary_p6",
+ "cfg": {
+  "kind": "eigprep",
+  "dataset": "minesweeper"
+ },
+ "env": {
+  "torch": "2.2.2",
+  "scipy": "1.15.3"
+ },
+ "result": {
+  "cached": false,
+  "n": 10000,
+  "eigh_seconds": 120.82901573181152,
+  "gb": 0.8
+ },
+ "status": "ok",
+ "seconds": 127.0
+}

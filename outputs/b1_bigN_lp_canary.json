@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "script": "scripts/b1_bigN_lp.py",
+  "mode": "canary",
+  "date": "2026-07-10T12:58:23",
+  "r": 0.5,
+  "lam0": 1.0,
+  "c0": 0.10355339059327379,
+  "beta": 0.2801694,
+  "hyp_coef_exact": 4854.064378718821,
+  "hyp_coef_int": 4855,
+  "witness_protocol": "construct on <= 20000 subsample (AAA) / continuous interval (BRASIL); sup evaluated on ALL in-window eigenvalues",
+  "lp": "HiGHS exact discrete minimax, Chebyshev basis (reused verbatim from frozen scripts/discrete_sep_check.py)",
+  "total_seconds": 9.3
+ },
+ "rows": [
+  {
+   "N": 10000,
+   "budget": 13,
+   "K": 12,
+   "m": 7,
+   "eigs_in_window": 1667,
+   "poly_disc": 0.011619326791989959,
+   "poly_cont": 0.01162072223067724,
+   "poly_disc_times_K": 0.1394319215038795,
+   "rat_disc": 0.0031751898108635357,
+   "rat_witness": "brasil6",
+   "rat_dof": 13,
+   "witness_constructed_on": 1667,
+   "witness_evaluated_on": 1667,
+   "beta_asymptote": 0.011673725000000001,
+   "proven_floor": 0.0014382415360176914,
+   "floor_certified_by_LP": true,
+   "ratio_disc_over_cont": 0.9998799180756944,
+   "sep_factor": 3.6594117152416556,
+   "lp_seconds": 0.036,
+   "eta": 0.0006283185307179586,
+   "eta_required": 8.989009600110572e-06,
+   "N_required_exact": 698985.2705355103,
+   "N_required_int": 699120,
+   "hypothesis_holds": false
+  }
+ ],
+ "canary_checks": {
+  "expected_eigs_in_window_~N/6": 1666,
+  "poly_disc_expected_band": [
+   0.011,
+   0.0117
+  ],
+  "poly_disc_in_band": true,
+  "rat_disc_expected_band": [
+   0.0001,
+   0.01
+  ],
+  "rat_disc_in_band": true,
+  "hypothesis_should_be_false_at_N1e4_K12": true
+ }
+}

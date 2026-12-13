@@ -1,0 +1,21 @@
+{
+ "line": 272,
+ "manifest": "manifest_p3",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "amazon-ratings",
+  "host": "ChebNet",
+  "resp": "native",
+  "split": 2
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.4958353638648987,
+  "sec_per_step": 0.19709960566802676
+ },
+ "status": "ok",
+ "seconds": 92.8
+}

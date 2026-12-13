@@ -1,0 +1,22 @@
+{
+ "line": 506,
+ "manifest": "manifest",
+ "cfg": {
+  "kind": "sharp",
+  "graph": "tolokers",
+  "target": "boxcar",
+  "delta": 0.06,
+  "resp": "gpr",
+  "seed": 1
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.9914657878586013,
+  "unstable": false
+ },
+ "status": "ok",
+ "seconds": 54.6
+}

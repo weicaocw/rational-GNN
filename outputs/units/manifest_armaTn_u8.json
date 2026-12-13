@@ -1,0 +1,23 @@
+{
+ "line": 8,
+ "manifest": "manifest_armaTn",
+ "cfg": {
+  "kind": "sharp",
+  "graph": "minesweeper",
+  "target": "gauss",
+  "delta": 0.06,
+  "resp": "armaTn",
+  "T": 32,
+  "seed": 3
+ },
+ "env": {
+  "torch": "2.2.2",
+  "scipy": "1.15.3"
+ },
+ "result": {
+  "auc": 0.7121692010575066,
+  "unstable": false
+ },
+ "status": "ok",
+ "seconds": 74.1
+}

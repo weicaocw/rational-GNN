@@ -1,0 +1,23 @@
+{
+ "line": 134,
+ "manifest": "manifest",
+ "cfg": {
+  "kind": "real",
+  "dataset": "tolokers",
+  "host": "BernNet",
+  "resp": "native",
+  "split": 7,
+  "budget": 13
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.7637177391148744,
+  "spectral_params": 13,
+  "unstable": false
+ },
+ "status": "ok",
+ "seconds": 53.3
+}

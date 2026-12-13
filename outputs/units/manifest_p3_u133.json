@@ -1,0 +1,21 @@
+{
+ "line": 133,
+ "manifest": "manifest_p3",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "cora",
+  "host": "BernNet",
+  "resp": "native",
+  "split": 3
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.8653136491775513,
+  "sec_per_step": 0.08656006001950894
+ },
+ "status": "ok",
+ "seconds": 35.0
+}

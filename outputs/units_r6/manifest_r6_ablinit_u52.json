@@ -1,0 +1,22 @@
+{
+ "line": 52,
+ "manifest": "manifest_r6_ablinit",
+ "cfg": {
+  "kind": "sharp",
+  "graph": "minesweeper",
+  "target": "gauss",
+  "delta": 0.2,
+  "resp": "rational",
+  "seed": 6
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.9994436330238433,
+  "unstable": false
+ },
+ "status": "ok",
+ "seconds": 244.7
+}

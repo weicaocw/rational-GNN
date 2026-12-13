@@ -1,0 +1,76 @@
+{
+ "small": {
+  "D1_path_lemma": {
+   "trials": 2000,
+   "violations": 0
+  },
+  "D2_identity": "PASS (all asserts passed)",
+  "D3_varW": {
+   "n": 200,
+   "kappa": 5.927145539226018,
+   "v0": 0.1686822774911154,
+   "varW_exact_arcsin": 15.711588096052147,
+   "varW_mc": 15.689164937500003,
+   "bound_n_kappa2_over_2": 3513.1054243166886,
+   "pass": true
+  },
+  "D4_end_to_end": {
+   "reps": 20000,
+   "Ek_mc": 3.13995,
+   "Ek_bound_kappa_sqrt_n_over_2_plus_1": 60.27145539226018,
+   "Edelta_oracle_z": 9.89999999999891e-07,
+   "Edelta_indep_z": 0.007402538125058861,
+   "Edelta_adversarial_z": 0.030661246920664707,
+   "bound_16kappa_sqrtn": 6.705799686186101,
+   "pass": true
+  },
+  "D5_adversarial_rate": [
+   {
+    "n": 24,
+    "Edelta_adv": 0.08494326004310684,
+    "Edelta_adv_times_sqrt_n": 0.41613528838830877
+   },
+   {
+    "n": 48,
+    "Edelta_adv": 0.06018461909664126,
+    "Edelta_adv_times_sqrt_n": 0.41697127243825105
+   },
+   {
+    "n": 96,
+    "Edelta_adv": 0.04324961028792129,
+    "Edelta_adv_times_sqrt_n": 0.42375790711853206
+   },
+   {
+    "n": 192,
+    "Edelta_adv": 0.03197160689774075,
+    "Edelta_adv_times_sqrt_n": 0.4430115803720524
+   },
+   {
+    "n": 384,
+    "Edelta_adv": 0.022604286111663045,
+    "Edelta_adv_times_sqrt_n": 0.44295173578763897
+   }
+  ]
+ },
+ "minesweeper": {
+  "n": 10000,
+  "delta": 0.06,
+  "lam0": 0.75,
+  "v0": 0.0028376593124609336,
+  "vbar": 0.0418843758917742,
+  "kappa": 352.3871094751734,
+  "Q": 36704897.91577889,
+  "n_eff_band=(sum g2)": 418.8437589177425,
+  "varW_bound_sharp": 3896208.4940825733,
+  "varW_mc(reps)": 684.5224609375,
+  "Ek_mc": 21.5625,
+  "Ek_bound": 1974.8815805621607,
+  "provable_bound_sharp_16(EkB)/n": 3.1598105288994573,
+  "provable_bound_coarse_16kappa/sqrt(n)": 56.38193751602775,
+  "frobenius_route_bound": 6.229000987113639,
+  "Edelta_oracle_z_mc": 0.00019609931484952832,
+  "docs94_anchor": 0.0004,
+  "reps": 64,
+  "wall_s": 15.0
+ }
+}

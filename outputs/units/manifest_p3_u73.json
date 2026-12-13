@@ -1,0 +1,21 @@
+{
+ "line": 73,
+ "manifest": "manifest_p3",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "chameleon-f",
+  "host": "GPR-GNN",
+  "resp": "rational",
+  "split": 3
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.44021740555763245,
+  "sec_per_step": 0.024191324893026257
+ },
+ "status": "ok",
+ "seconds": 12.1
+}

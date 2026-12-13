@@ -1,0 +1,21 @@
+{
+ "line": 53,
+ "manifest": "manifest_p3",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "chameleon-f",
+  "host": "BernNet",
+  "resp": "native",
+  "split": 3
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.385869562625885,
+  "sec_per_step": 0.0953116607032345
+ },
+ "status": "ok",
+ "seconds": 42.2
+}

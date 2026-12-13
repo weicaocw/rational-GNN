@@ -1,0 +1,38 @@
+[
+ {
+  "dtype": "torch.float32",
+  "tol": 1e-06,
+  "peak_mem_gib": 8.88,
+  "t_forward_s": 2.27,
+  "t_backward_s": 0.27,
+  "forward_stats": {
+   "iterations": 30,
+   "converged": true,
+   "max_rel_residual": 3.991770540778816e-07
+  },
+  "backward_stats": {
+   "iterations": 30,
+   "converged": true,
+   "max_rel_residual": 3.517494917559816e-07
+  },
+  "grad_finite": true
+ },
+ {
+  "dtype": "torch.float64",
+  "tol": 1e-08,
+  "peak_mem_gib": 16.04,
+  "t_forward_s": 0.4,
+  "t_backward_s": 0.14,
+  "forward_stats": {
+   "iterations": 20,
+   "converged": true,
+   "max_rel_residual": 2.4220903151363997e-09
+  },
+  "backward_stats": {
+   "iterations": 20,
+   "converged": true,
+   "max_rel_residual": 2.37925565995866e-09
+  },
+  "grad_finite": true
+ }
+]

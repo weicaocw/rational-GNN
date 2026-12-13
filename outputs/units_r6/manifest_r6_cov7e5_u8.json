@@ -1,0 +1,26 @@
+{
+ "line": 8,
+ "manifest": "manifest_r6_cov7e5",
+ "cfg": {
+  "kind": "sharpbig",
+  "n": 700000,
+  "delta": 0.06,
+  "lam0": 0.75,
+  "resp": "gpr",
+  "seed": 4
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.8195403412863629,
+  "n": 700000,
+  "pos_rate": 0.5,
+  "spectral_params": 13,
+  "sec_per_step": 1.9935008465649677,
+  "steps": 300
+ },
+ "status": "ok",
+ "seconds": 672.0
+}

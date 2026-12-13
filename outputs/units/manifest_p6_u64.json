@@ -1,0 +1,21 @@
+{
+ "line": 64,
+ "manifest": "manifest_p6",
+ "cfg": {
+  "kind": "mcreal",
+  "dataset": "amazon-ratings",
+  "resp": "cayley",
+  "split": 2
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.4893026351928711,
+  "spectral_params": 12,
+  "sec_per_step": 1.1155217287944401
+ },
+ "status": "ok",
+ "seconds": 445.0
+}

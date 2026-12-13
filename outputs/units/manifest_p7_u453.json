@@ -1,0 +1,24 @@
+{
+ "line": 453,
+ "manifest": "manifest_p7",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "tolokers",
+  "host": "GPR-GNN",
+  "resp": "rational",
+  "split": 3,
+  "lr": 0.005,
+  "dropout": 0.0,
+  "solver": "iter"
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.7894268075449599,
+  "sec_per_step": 0.2994109720882783
+ },
+ "status": "ok",
+ "seconds": 104.8
+}

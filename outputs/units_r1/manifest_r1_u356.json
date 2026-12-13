@@ -1,0 +1,23 @@
+{
+ "line": 356,
+ "manifest": "manifest_r1",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "roman-empire",
+  "host": "GPR-GNN",
+  "resp": "rational",
+  "split": 8,
+  "seed": 9,
+  "eps": 0.05
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.7239675521850586,
+  "sec_per_step": 0.21566980938578761
+ },
+ "status": "ok",
+ "seconds": 79.9
+}

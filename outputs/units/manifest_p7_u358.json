@@ -1,0 +1,23 @@
+{
+ "line": 358,
+ "manifest": "manifest_p7",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "tolokers",
+  "host": "BernNet",
+  "resp": "native",
+  "split": 8,
+  "lr": 0.01,
+  "dropout": 0.0
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.7813451491070388,
+  "sec_per_step": 6.00286541824721
+ },
+ "status": "ok",
+ "seconds": 1908.5
+}

@@ -1,0 +1,21 @@
+{
+ "line": 224,
+ "manifest": "manifest_p3",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "pubmed",
+  "host": "ChebNet",
+  "resp": "native",
+  "split": 4
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.8772819638252258,
+  "sec_per_step": 0.09813733037524049
+ },
+ "status": "ok",
+ "seconds": 59.7
+}

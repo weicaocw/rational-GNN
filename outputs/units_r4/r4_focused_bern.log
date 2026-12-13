@@ -1,0 +1,6 @@
+[focused] lines: 120 130 121 131  09:20:20
+[focused] L120 bernnet bud=13 auc=0.8730 66.6s 09:21:27
+[focused] L130 bernnet bud=33 auc=0.9494 94.4s 09:23:15
+[focused] L121 bernnet bud=13 auc=0.8862 95.4s 09:25:04
+[focused] L131 bernnet bud=33 auc=0.9558 99.6s 09:26:59
+[focused] DONE 09:27:11

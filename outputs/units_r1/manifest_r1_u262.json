@@ -1,0 +1,22 @@
+{
+ "line": 262,
+ "manifest": "manifest_r1",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "roman-empire",
+  "host": "BernNet",
+  "resp": "native",
+  "split": 6,
+  "seed": 5
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.7297917604446411,
+  "sec_per_step": 0.5548945685161705
+ },
+ "status": "ok",
+ "seconds": 189.3
+}

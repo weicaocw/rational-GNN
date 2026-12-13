@@ -1,0 +1,21 @@
+{
+ "line": 37,
+ "manifest": "manifest_p6",
+ "cfg": {
+  "kind": "mcreal",
+  "dataset": "roman-empire",
+  "resp": "ergnn",
+  "split": 5
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.7252029776573181,
+  "spectral_params": 32,
+  "sec_per_step": 0.6329255777339998
+ },
+ "status": "ok",
+ "seconds": 205.9
+}

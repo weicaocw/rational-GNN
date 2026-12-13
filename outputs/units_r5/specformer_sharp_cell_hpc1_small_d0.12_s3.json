@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "graph": "minesweeper",
+  "n": 10000,
+  "lam0": 0.75,
+  "config": "small",
+  "config_detail": {
+   "nlayer": 1,
+   "nheads": 1,
+   "hidden_dim": 16,
+   "lr": 0.01,
+   "weight_decay": 0.0,
+   "tran_dropout": 0.0,
+   "feat_dropout": 0.0,
+   "prop_dropout": 0.0
+  },
+  "seeds": 1,
+  "max_epoch": 2000,
+  "patience": 200,
+  "device": "cpu",
+  "threads": 8,
+  "torch": "2.9.1",
+  "selection": "best-val-AUC->test-AUC",
+  "loss": "cross_entropy(nclass=2)",
+  "spectrum": "full (untruncated)",
+  "seed_range": [
+   3
+  ]
+ },
+ "rows": [
+  {
+   "delta": 0.12,
+   "model": "Specformer",
+   "config": "small",
+   "auc_mean": 0.9997007331662406,
+   "auc_std": 0.0,
+   "aucs": [
+    0.9997007331662406
+   ],
+   "params": 2233,
+   "epochs": [
+    413
+   ],
+   "sec_per_epoch": [
+    0.23968842474080748
+   ]
+  }
+ ]
+}

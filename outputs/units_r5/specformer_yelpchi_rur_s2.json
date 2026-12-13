@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "dataset": "yelpchi_rur",
+  "n": 45954,
+  "d": 32,
+  "config": "penn(official)",
+  "config_detail": {
+   "nlayer": 1,
+   "nheads": 1,
+   "hidden_dim": 64,
+   "lr": 0.001,
+   "weight_decay": 0.001,
+   "tran_dropout": 0.0,
+   "feat_dropout": 0.4,
+   "prop_dropout": 0.4,
+   "norm": "batch"
+  },
+  "spectrum": "sm3000+lm3000 (official Penn94 truncated spectrum, sliced from the cached full spectrum)",
+  "one_time_eigh_sec_cluster": 2662.9,
+  "loss": "weighted CE (equivalent to the duel's BCE pos_weight)",
+  "selection": "best-val-AUC->test",
+  "split": "stratified 40/20/40 split, same seed as the duel",
+  "device": "cpu",
+  "threads": 16,
+  "torch": "2.9.1",
+  "host": "node.cluster.site",
+  "duel_reference": {
+   "rational_aaa": [
+    0.7993,
+    0.0039
+   ],
+   "best_rival_cheb": [
+    0.799,
+    0.004
+   ],
+   "source": "outputs/duel_summary.json yelpchi_rur/single"
+  }
+ },
+ "row": {
+  "seed": 2,
+  "test_auc": 0.8610770482499068,
+  "test_ap": 0.5451034600395189,
+  "params": 34245,
+  "epochs": 843,
+  "best_epoch": 642,
+  "sec_per_epoch": 0.3105819338439905,
+  "load_sec": 47.22238492965698
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "line": 106,
+ "manifest": "manifest_p2",
+ "cfg": {
+  "kind": "scaletime",
+  "n": 30000
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "rational": 0.06260967254638672,
+  "gpr": 0.06616067886352539,
+  "n": 30000
+ },
+ "status": "ok",
+ "seconds": 4.5
+}

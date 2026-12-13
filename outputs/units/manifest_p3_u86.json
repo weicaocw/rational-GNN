@@ -1,0 +1,21 @@
+{
+ "line": 86,
+ "manifest": "manifest_p3",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "squirrel-f",
+  "host": "GPR-GNN",
+  "resp": "native",
+  "split": 6
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.26457399129867554,
+  "sec_per_step": 0.06888915217199991
+ },
+ "status": "ok",
+ "seconds": 28.8
+}

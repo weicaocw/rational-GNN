@@ -1,0 +1,22 @@
+{
+ "line": 109,
+ "manifest": "manifest_r6_fig4",
+ "cfg": {
+  "kind": "sharp",
+  "graph": "minesweeper",
+  "target": "gauss",
+  "delta": 0.5,
+  "resp": "gpr",
+  "seed": 6
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.9996674148582037,
+  "unstable": false
+ },
+ "status": "ok",
+ "seconds": 49.7
+}

@@ -1,0 +1,22 @@
+{
+ "line": 349,
+ "manifest": "manifest",
+ "cfg": {
+  "kind": "sharp",
+  "graph": "minesweeper",
+  "target": "comb",
+  "delta": 0.5,
+  "resp": "bernnet",
+  "seed": 4
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.9998594996838743,
+  "unstable": false
+ },
+ "status": "ok",
+ "seconds": 33.1
+}

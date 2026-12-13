@@ -1,0 +1,19 @@
+{
+ "line": 166,
+ "manifest": "manifest",
+ "cfg": {
+  "kind": "roman",
+  "host": "GPR-GNN",
+  "resp": "native",
+  "split": 6
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.716378390789032
+ },
+ "status": "ok",
+ "seconds": 39.2
+}

@@ -1,0 +1,18 @@
+{
+ "line": 40,
+ "manifest": "manifest_p2",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "amazon-ratings",
+  "host": "GPR-GNN",
+  "resp": "native",
+  "split": 0
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "status": "error",
+ "error": "orch_geometric/datasets/heterophilous_graph_dataset.py\", line 93, in __init__\n    self.load(self.processed_paths[0])\n  File \"/scratch/anon/aaa/venv/lib/python3.11/site-packages/torch_geometric/data/in_memory_dataset.py\", line 131, in load\n    out = fs.torch_load(path)\n          ^^^^^^^^^^^^^^^^^^^\n  File \"/scratch/anon/aaa/venv/lib/python3.11/site-packages/torch_geometric/io/fs.py\", line 220, in torch_load\n    return torch.load(f, map_location, weights_only=True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/scratch/anon/aaa/venv/lib/python3.11/site-packages/torch/serialization.py\", line 1521, in load\n    return _load(\n           ^^^^^^\n  File \"/scratch/anon/aaa/venv/lib/python3.11/site-packages/torch/serialization.py\", line 2122, in _load\n    result = unpickler.load()\n             ^^^^^^^^^^^^^^^^\n  File \"/scratch/anon/aaa/venv/lib/python3.11/site-packages/torch/_weights_only_unpickler.py\", line 535, in load\n    self.append(self.persistent_load(pid))\n                ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/scratch/anon/aaa/venv/lib/python3.11/site-packages/torch/serialization.py\", line 2086, in persistent_load\n    typed_storage = load_tensor(\n                    ^^^^^^^^^^^^\n  File \"/scratch/anon/aaa/venv/lib/python3.11/site-packages/torch/serialization.py\", line 2039, in load_tensor\n    zip_file.get_storage_from_record(name, numel, torch.UntypedStorage)\nRuntimeError: PytorchStreamReader failed reading file data/1: file read failed\n",
+ "seconds": 37.1
+}

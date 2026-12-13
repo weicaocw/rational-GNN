@@ -1,0 +1,23 @@
+{
+ "line": 22,
+ "manifest": "manifest_p7",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "minesweeper",
+  "host": "GPR-GNN",
+  "resp": "native",
+  "split": 2,
+  "lr": 0.01,
+  "dropout": 0.5
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.89396,
+  "sec_per_step": 1.5298860001801653
+ },
+ "status": "ok",
+ "seconds": 470.0
+}

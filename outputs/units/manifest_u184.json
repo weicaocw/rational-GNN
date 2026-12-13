@@ -1,0 +1,19 @@
+{
+ "line": 184,
+ "manifest": "manifest",
+ "cfg": {
+  "kind": "roman",
+  "host": "BernNet",
+  "resp": "native",
+  "split": 4
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.7214966416358948
+ },
+ "status": "ok",
+ "seconds": 192.2
+}

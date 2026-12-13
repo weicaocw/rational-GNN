@@ -1,0 +1,21 @@
+{
+ "line": 160,
+ "manifest": "manifest_p3",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "citeseer",
+  "host": "GPR-GNN",
+  "resp": "native",
+  "split": 0
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.6651651859283447,
+  "sec_per_step": 0.030014393733585394
+ },
+ "status": "ok",
+ "seconds": 39.8
+}

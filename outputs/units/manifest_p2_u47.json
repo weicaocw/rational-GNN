@@ -1,0 +1,21 @@
+{
+ "line": 47,
+ "manifest": "manifest_p2",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "amazon-ratings",
+  "host": "GPR-GNN",
+  "resp": "native",
+  "split": 7
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.456638902425766,
+  "sec_per_step": 0.19194854295927027
+ },
+ "status": "ok",
+ "seconds": 73.4
+}

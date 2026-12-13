@@ -1,0 +1,22 @@
+{
+ "line": 144,
+ "manifest": "manifest_p8",
+ "cfg": {
+  "kind": "sharp",
+  "graph": "tolokers",
+  "target": "twoband",
+  "delta": 0.25,
+  "resp": "rational",
+  "seed": 4
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "auc": 0.9832724379090828,
+  "unstable": false
+ },
+ "status": "ok",
+ "seconds": 271.6
+}

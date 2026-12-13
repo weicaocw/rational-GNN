@@ -1,0 +1,23 @@
+{
+ "line": 89,
+ "manifest": "manifest_p6",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "cora",
+  "host": "ChebNet",
+  "resp": "native",
+  "split": 3,
+  "lr": 0.05,
+  "dropout": 0.5
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.7785977721214294,
+  "sec_per_step": 0.02213957222593187
+ },
+ "status": "ok",
+ "seconds": 10.5
+}

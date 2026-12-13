@@ -1,0 +1,21 @@
+{
+ "line": 75,
+ "manifest": "manifest_p2",
+ "cfg": {
+  "kind": "matvec",
+  "dataset": "amazon-ratings",
+  "host": "BernNet",
+  "resp": "rational",
+  "split": 5
+ },
+ "env": {
+  "torch": "2.9.1",
+  "scipy": "1.17.0"
+ },
+ "result": {
+  "acc": 0.49697861075401306,
+  "sec_per_step": 3.5507965887899813
+ },
+ "status": "ok",
+ "seconds": 1157.9
+}
